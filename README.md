@@ -33,7 +33,10 @@ Feito para todo mundo usar, em qualquer dash.
   Fila ("A seguir"), relacionados e letra (sincronizada quando a fonte
   tem; senão letra em texto, avisado na tela), tudo com capas.
 
-- **Perfil**: nome editável e avatar com ícone/cor à escolha,
+- **Perfil**: nome editável e avatar com ícone/cor ou **imagem
+  JPG/PNG escolhida do HD interno ou do pendrive** (seletor de
+  arquivos com prévia; a cópia redimensionada fica na pasta do
+  app e o original não é mexido),
   **favoritos** com coração (LT numa música) e **playlists próprias**
   (criar, renomear, apagar com confirmação, adicionar com RT, tocar tudo
   ou aleatório). Tudo guardado na pasta do app, neste console, sem
@@ -47,6 +50,10 @@ Feito para todo mundo usar, em qualquer dash.
   (apertar o analógico direito); as setas ◀▶ giram as seções,
   igual LB/RB.
 
+- Na tela tocando, **tempo atual e duração total** da música junto
+  da barra de progresso, e **letra sincronizada** acompanhando a
+  posição real (quando a fonte não tem sincronizada, a tela avisa
+  que o destaque é estimado).
 - Toca em streaming: começa após poucos segundos de buffer e baixa o resto
   enquanto toca. Música já escutada toca do cache, sem baixar de novo.
 
