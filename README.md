@@ -16,7 +16,10 @@ Feito para todo mundo usar, em qualquer dash.
   (sincronizada quando a fonte tem; senão letra em texto, avisado na tela).
 - Toca em streaming: começa após poucos segundos de buffer e baixa o resto
   enquanto toca. Música já escutada toca do cache, sem baixar de novo.
-- HUD em português, preto e cinza, navegação completa no controle:
+- Configurações (botão **Back**): tema escolhível com prévia ao vivo
+  (Preto e Cinza é o padrão; também azul, verde, vermelho, roxo,
+  laranja e claro), autoplay e volume guardados na pasta do app.
+- HUD em português, navegação completa no controle:
   pausar/retomar, voltar 10s, avançar 30s, anterior/próxima (LB/RB),
   abas A seguir/Letra/Relacionados (LT/RT), autoplay, repetir, aleatório
   e volume.
