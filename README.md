@@ -33,10 +33,14 @@ Feito para todo mundo usar, em qualquer dash.
   Fila ("A seguir"), relacionados e letra (sincronizada quando a fonte
   tem; senão letra em texto, avisado na tela), tudo com capas.
 
-- **Perfil**: nome editável e avatar com ícone/cor ou **imagem
-  JPG/PNG escolhida do HD interno ou do pendrive** (seletor de
-  arquivos com prévia; a cópia redimensionada fica na pasta do
-  app e o original não é mexido),
+- **Perfil organizado em duas colunas** (Editar perfil / Minha
+  música), avatar grande, nome em destaque e contagens de
+  favoritos/playlists: nome editável, avatar com ícone/cor
+  (esquerda/direita nas linhas próprias) ou **foto JPG/PNG do
+  HD interno ou do pendrive** (A na linha "Foto do HD ou
+  pendrive" abre o seletor com os lugares e o estado de cada
+  um, prévia; a cópia redimensionada fica na pasta do app e o
+  original não é mexido),
   **favoritos** com coração (LT numa música) e **playlists próprias**
   (criar, renomear, apagar com confirmação, adicionar com RT, tocar tudo
   ou aleatório). Tudo guardado na pasta do app, neste console, sem
@@ -66,7 +70,10 @@ Feito para todo mundo usar, em qualquer dash.
 - HUD em português, navegação completa no controle:
   pausar/retomar, voltar 10s, avançar 30s, anterior/próxima (LB/RB na
   tela tocando), abas A seguir/Letra/Relacionados (LT/RT), autoplay,
-  repetir, aleatório e volume.
+  repetir, aleatório e volume. No menuzinho da tela tocando as
+  **setas andam em 2D entre as fileiras**, sem rodar por todos
+  os itens; direita na ponta foca os títulos das abas e
+  esquerda na ponta foca o trilho de seções.
 
 - Atualização de dentro do app, com assinatura verificada, backup e
   volta automática para a versão anterior se a nova não abrir.
