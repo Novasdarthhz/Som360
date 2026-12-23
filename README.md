@@ -10,10 +10,18 @@ Feito para todo mundo usar, em qualquer dash.
 
 ## O que já funciona
 
-- Busca de verdade com teclado na tela em português (acentos), sugestões
-  enquanto digita, buscas recentes, lista com capas, fila ("A seguir") e
-  relacionados também com capas, e letra
-  (sincronizada quando a fonte tem; senão letra em texto, avisado na tela).
+- Busca completa agrupada com teclado na tela em português (acentos) e
+  sugestões enquanto digita: seções de **Músicas, Playlists, Artistas e
+  Álbuns** — gênero traz as playlists dele em destaque, banda/cantor traz
+  o artista primeiro. Abrir playlist/álbum mostra as faixas e toca na
+  fila; abrir artista mostra top músicas, álbuns, playlists e parecidos.
+  Fila ("A seguir"), relacionados e letra (sincronizada quando a fonte
+  tem; senão letra em texto, avisado na tela), tudo com capas.
+- **Perfil** (◀ na lista): nome editável e avatar com ícone/cor à escolha,
+  **favoritos** com coração (LT numa música) e **playlists próprias**
+  (criar, renomear, apagar com confirmação, adicionar com RT, tirar faixa
+  com X, tocar tudo ou aleatório). Tudo guardado na pasta do app, neste
+  console, sem conta, e sobrevive às atualizações.
 - Toca em streaming: começa após poucos segundos de buffer e baixa o resto
   enquanto toca. Música já escutada toca do cache, sem baixar de novo.
 - Configurações (botão **Back**): tema escolhível com prévia ao vivo
