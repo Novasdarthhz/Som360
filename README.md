@@ -1,0 +1,74 @@
+# Som360
+
+App de música em streaming para **Xbox 360 desbloqueado**: catálogo só de
+músicas para buscar e tocar, sem conta paga e sem baixar MP3 manualmente.
+Feito para todo mundo usar, em qualquer dash.
+
+> Projeto não oficial, sem ligação com Spotify ou YouTube. O catálogo usa a
+> API interna do YouTube Music de forma não oficial; o serviço pode mudar as
+> regras e o app pode precisar de atualização.
+
+## O que já funciona
+
+- Busca de músicas, lista, capa, fila ("A seguir"), relacionados e letra
+  (sincronizada quando a fonte tem; senão letra em texto, avisado na tela).
+- Toca em streaming: começa após poucos segundos de buffer e baixa o resto
+  enquanto toca. Música já escutada toca do cache, sem baixar de novo.
+- HUD em português, preto e cinza, navegação completa no controle:
+  pausar/retomar, voltar 10s, avançar 30s, anterior/próxima (LB/RB),
+  abas A seguir/Letra/Relacionados (LT/RT), autoplay, repetir, aleatório
+  e volume.
+- Atualização de dentro do app, com assinatura verificada, backup e
+  volta automática para a versão anterior se a nova não abrir.
+
+## Requisitos
+
+- Xbox 360 desbloqueado (ABadAvatar/BadUpdate, RGH ou JTAG).
+- Internet no console e **data/hora certas** (relógio errado quebra a
+  conexão segura).
+- Qualquer dash: Series 360, Aurora, FSD, XeXMenu ou gerenciador de
+  arquivos. Não depende de recurso de nenhuma dash específica.
+
+## Instalação
+
+1. Baixe o pacote da release mais recente aqui no GitHub.
+2. Copie a pasta `Som360` inteira para o pendrive ou HD interno
+   (por exemplo, dentro da pasta de jogos/apps da sua dash).
+3. Abra o `default.xex` pela sua dash. Só isso: sem PC, sem mexer em
+   `launch.ini`, sem plugin.
+
+A partir daí o app se atualiza sozinho de dentro dele, sempre pedindo sua
+confirmação antes. Cache, configurações e logs ficam na pasta do app.
+
+## Compatibilidade (honesto)
+
+Só entra como confirmado o que foi testado de verdade:
+
+- ✅ Series 360 + ABadAvatar (console do autor): abre, busca, toca em
+  streaming e usa o cache.
+- ❓ Aurora, FSD, XeXMenu, RGH/JTAG e outras placas: o app foi feito para
+  funcionar em qualquer dash e desbloqueio, mas ainda **não confirmado**
+  em teste real. Relatos ajudam.
+
+## Limitações atuais
+
+- A busca ainda é fixa de teste em algumas versões (teclado na tela a
+  caminho); confira as notas de cada release.
+- A imagem é 720p escalada para a TV.
+- **Segundo plano dentro do jogo ainda não existe.** Isso exige um plugin
+  residente no DashLaunch e virá depois, com o próprio app oferecendo
+  instalar, avisando antes o que muda, o pior caso (a dash pode não abrir
+  no próximo boot) e só usando slot livre, sem tocar nos seus plugins.
+  Nunca instale plugin sem ter como desfazer fora do Xbox.
+
+## Licenças e créditos
+
+Código próprio, feito do zero. Bibliotecas usadas:
+
+- xsdk (MIT) — toolchain e base do console.
+- mbedTLS 3.6.2 (Apache-2.0) — conexão segura.
+- FFmpeg-xenon / FFmpeg 9.1 (LGPL 2.1 ou posterior) — decodificação AAC e
+  JPEG; textos de licença e oferta de fonte/relink acompanham o pacote.
+- Fonte DejaVu Sans/Bold (licença DejaVu, texto no pacote).
+- Pacote de CAs da Mozilla via curl.se (MPL-2.0).
+- Letra sincronizada via LRCLIB quando disponível, com crédito na tela.
