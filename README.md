@@ -10,6 +10,21 @@ Feito para todo mundo usar, em qualquer dash.
 
 ## O que já funciona
 
+- **Início ao abrir**: Continuar ouvindo e Seus favoritos (guardados neste
+  console, sem conta) e as prateleiras públicas de **mixes e playlists**
+  do catálogo. Abrir um mix/playlist mostra as faixas; tocar uma música
+  entra na fila da prateleira dela.
+
+- **Explorar**: **Lançamentos**, **Paradas** (álbuns mais ouvidos e top
+  artistas), **Momentos e gêneros** navegáveis (rock, brasileira, festa,
+  foco e mais), **Novos álbuns e singles** e **Em alta**. Abrir um
+  gênero/humor mostra as playlists, álbuns e músicas dele.
+
+- **Navegação por seções**: **LB/RB** nas listas troca entre Início,
+  Explorar, Buscar, Perfil e Configurações sem parar a música, com o
+  trilho de ícones rotulado à esquerda. Na tela "tocando", LB/RB é
+  música anterior/próxima.
+
 - Busca completa agrupada com teclado na tela em português (acentos) e
   sugestões enquanto digita: seções de **Músicas, Playlists, Artistas e
   Álbuns** — gênero traz as playlists dele em destaque, banda/cantor traz
@@ -17,34 +32,42 @@ Feito para todo mundo usar, em qualquer dash.
   fila; abrir artista mostra top músicas, álbuns, playlists e parecidos.
   Fila ("A seguir"), relacionados e letra (sincronizada quando a fonte
   tem; senão letra em texto, avisado na tela), tudo com capas.
-- **Perfil** (◀ na lista): nome editável e avatar com ícone/cor à escolha,
+
+- **Perfil**: nome editável e avatar com ícone/cor à escolha,
   **favoritos** com coração (LT numa música) e **playlists próprias**
   (criar, renomear, apagar com confirmação, adicionar com RT, tocar tudo
   ou aleatório). Tudo guardado na pasta do app, neste console, sem
   conta, e sobrevive às atualizações.
+
 - **Menu de opções da música (X)**: em qualquer lista e nas abas
   A seguir/Relacionados, o X abre as opções da música sem parar a
   reprodução — curtir/descurtir, tocar agora, tocar em seguida,
   adicionar à fila, adicionar a uma playlist, ir para o artista/álbum
   e remover da sua playlist. Voltar à tela "tocando" é na seta
   direita (▶).
+
 - Toca em streaming: começa após poucos segundos de buffer e baixa o resto
   enquanto toca. Música já escutada toca do cache, sem baixar de novo.
+
 - Configurações (botão **Back**): tema escolhível com prévia ao vivo
   (Preto e Cinza é o padrão; também azul, verde, vermelho, roxo,
   laranja e claro), autoplay e volume guardados na pasta do app.
+
 - HUD em português, navegação completa no controle:
-  pausar/retomar, voltar 10s, avançar 30s, anterior/próxima (LB/RB),
-  abas A seguir/Letra/Relacionados (LT/RT), autoplay, repetir, aleatório
-  e volume.
+  pausar/retomar, voltar 10s, avançar 30s, anterior/próxima (LB/RB na
+  tela tocando), abas A seguir/Letra/Relacionados (LT/RT), autoplay,
+  repetir, aleatório e volume.
+
 - Atualização de dentro do app, com assinatura verificada, backup e
   volta automática para a versão anterior se a nova não abrir.
 
 ## Requisitos
 
 - Xbox 360 desbloqueado (ABadAvatar/BadUpdate, RGH ou JTAG).
+
 - Internet no console e **data/hora certas** (relógio errado quebra a
   conexão segura).
+
 - Qualquer dash: Series 360, Aurora, FSD, XeXMenu ou gerenciador de
   arquivos. Não depende de recurso de nenhuma dash específica.
 
@@ -55,13 +78,16 @@ Feito para todo mundo usar, em qualquer dash.
    aqui no GitHub. Ele traz a pasta `Som360` pronta, um LEIA-ME em
    português e as artes em preto e cinza (capa, fundo e banner) na
    pasta `artes/`, para usar na sua dash se quiser.
+
 2. Copie a pasta `Som360` inteira para o pendrive ou HD interno
    (por exemplo, dentro da pasta de jogos/apps da sua dash).
+
 3. Abra o `default.xex` pela sua dash. Só isso: sem PC, sem mexer em
    `launch.ini`, sem plugin.
 
 A partir daí o app se atualiza sozinho de dentro dele, sempre pedindo sua
-confirmação antes. Cache, configurações e logs ficam na pasta do app.
+confirmação antes. Cache, configurações, favoritos, playlists, histórico
+e logs ficam na pasta do app.
 
 ## Compatibilidade (honesto)
 
@@ -69,15 +95,22 @@ Só entra como confirmado o que foi testado de verdade:
 
 - ✅ Series 360 + ABadAvatar (console do autor): abre, busca, toca em
   streaming e usa o cache.
+
 - ❓ Aurora, FSD, XeXMenu, RGH/JTAG e outras placas: o app foi feito para
   funcionar em qualquer dash e desbloqueio, mas ainda **não confirmado**
   em teste real. Relatos ajudam.
 
 ## Limitações atuais
 
+- As prateleiras do Início e do Explorar são as públicas do catálogo sem
+  conta: o que aparece pode variar e não é personalizado pela sua conta
+  (não há conta). Prateleiras de vídeo/podcast ficam fora: só músicas.
+
 - As capas das listas carregam só as que aparecem na tela (com folga
   mínima de rolagem) e ficam em cache na pasta do app.
+
 - A imagem é 720p escalada para a TV.
+
 - **Segundo plano dentro do jogo ainda não existe.** Isso exige um plugin
   residente no DashLaunch e virá depois, com o próprio app oferecendo
   instalar, avisando antes o que muda, o pior caso (a dash pode não abrir
@@ -89,9 +122,14 @@ Só entra como confirmado o que foi testado de verdade:
 Código próprio, feito do zero. Bibliotecas usadas:
 
 - xsdk (MIT) — toolchain e base do console.
+
 - mbedTLS 3.6.2 (Apache-2.0) — conexão segura.
+
 - FFmpeg-xenon / FFmpeg 9.1 (LGPL 2.1 ou posterior) — decodificação AAC e
   JPEG; textos de licença e oferta de fonte/relink acompanham o pacote.
+
 - Fonte DejaVu Sans/Bold (licença DejaVu, texto no pacote).
+
 - Pacote de CAs da Mozilla via curl.se (MPL-2.0).
+
 - Letra sincronizada via LRCLIB quando disponível, com crédito na tela.
