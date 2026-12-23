@@ -43,8 +43,9 @@ Feito para todo mundo usar, em qualquer dash.
   A seguir/Relacionados, o X abre as opções da música sem parar a
   reprodução — curtir/descurtir, tocar agora, tocar em seguida,
   adicionar à fila, adicionar a uma playlist, ir para o artista/álbum
-  e remover da sua playlist. Voltar à tela "tocando" é na seta
-  direita (▶).
+  e remover da sua playlist. Voltar à tela "tocando" é no R3
+  (apertar o analógico direito); as setas ◀▶ giram as seções,
+  igual LB/RB.
 
 - Toca em streaming: começa após poucos segundos de buffer e baixa o resto
   enquanto toca. Música já escutada toca do cache, sem baixar de novo.
