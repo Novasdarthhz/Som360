@@ -10,7 +10,9 @@ Feito para todo mundo usar, em qualquer dash.
 
 ## O que já funciona
 
-- Busca de músicas, lista, capa, fila ("A seguir"), relacionados e letra
+- Busca de verdade com teclado na tela em português (acentos), sugestões
+  enquanto digita, buscas recentes, lista com capas, fila ("A seguir") e
+  relacionados também com capas, e letra
   (sincronizada quando a fonte tem; senão letra em texto, avisado na tela).
 - Toca em streaming: começa após poucos segundos de buffer e baixa o resto
   enquanto toca. Música já escutada toca do cache, sem baixar de novo.
@@ -52,8 +54,8 @@ Só entra como confirmado o que foi testado de verdade:
 
 ## Limitações atuais
 
-- A busca ainda é fixa de teste em algumas versões (teclado na tela a
-  caminho); confira as notas de cada release.
+- As capas das listas carregam só as que aparecem na tela (com folga
+  mínima de rolagem) e ficam em cache na pasta do app.
 - A imagem é 720p escalada para a TV.
 - **Segundo plano dentro do jogo ainda não existe.** Isso exige um plugin
   residente no DashLaunch e virá depois, com o próprio app oferecendo
