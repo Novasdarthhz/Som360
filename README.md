@@ -43,8 +43,12 @@ Feito para todo mundo usar, em qualquer dash.
   original não é mexido),
   **favoritos** com coração (LT numa música) e **playlists próprias**
   (criar, renomear, apagar com confirmação, adicionar com RT, tocar tudo
-  ou aleatório). Tudo guardado na pasta do app, neste console, sem
-  conta, e sobrevive às atualizações.
+  ou aleatório). Ao abrir uma playlist sua, **Adicionar músicas** busca
+  direto para ela e as **sugestões** mostram em alta/variado se ela
+  estiver vazia, ou músicas no estilo das presentes; A/RT adiciona uma
+  sugestão sem duplicar e o X permite adicionar ou dispensar. Tudo
+  guardado na pasta do app, neste console, sem conta, e sobrevive às
+  atualizações.
 
 - **Menu de opções da música (X)**: em qualquer lista e nas abas
   A seguir/Relacionados, o X abre as opções da música sem parar a
@@ -73,7 +77,13 @@ Feito para todo mundo usar, em qualquer dash.
   repetir, aleatório e volume. No menuzinho da tela tocando as
   **setas andam em 2D entre as fileiras**, sem rodar por todos
   os itens; direita na ponta foca os títulos das abas e
-  esquerda na ponta foca o trilho de seções.
+  esquerda na ponta foca o trilho de seções. Com o foco no
+  **Volume**, cima/baixo aumenta e diminui em passos de 10
+  pontos, com porcentagem e barrinha na hora; para sair, vire
+  para o lado. Pular com LB/RB, próxima automática e Tocar em
+  seguida **não mudam a tela atual**, só o miniplayer atualiza;
+  a tela tocando abre ao tocar numa lista, no Tocar agora ou
+  no R3.
 
 - Atualização de dentro do app, com assinatura verificada, backup e
   volta automática para a versão anterior se a nova não abrir.
