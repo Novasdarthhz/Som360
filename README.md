@@ -19,9 +19,15 @@ Feito para todo mundo usar, em qualquer dash.
   tem; senão letra em texto, avisado na tela), tudo com capas.
 - **Perfil** (◀ na lista): nome editável e avatar com ícone/cor à escolha,
   **favoritos** com coração (LT numa música) e **playlists próprias**
-  (criar, renomear, apagar com confirmação, adicionar com RT, tirar faixa
-  com X, tocar tudo ou aleatório). Tudo guardado na pasta do app, neste
-  console, sem conta, e sobrevive às atualizações.
+  (criar, renomear, apagar com confirmação, adicionar com RT, tocar tudo
+  ou aleatório). Tudo guardado na pasta do app, neste console, sem
+  conta, e sobrevive às atualizações.
+- **Menu de opções da música (X)**: em qualquer lista e nas abas
+  A seguir/Relacionados, o X abre as opções da música sem parar a
+  reprodução — curtir/descurtir, tocar agora, tocar em seguida,
+  adicionar à fila, adicionar a uma playlist, ir para o artista/álbum
+  e remover da sua playlist. Voltar à tela "tocando" é na seta
+  direita (▶).
 - Toca em streaming: começa após poucos segundos de buffer e baixa o resto
   enquanto toca. Música já escutada toca do cache, sem baixar de novo.
 - Configurações (botão **Back**): tema escolhível com prévia ao vivo
@@ -44,7 +50,11 @@ Feito para todo mundo usar, em qualquer dash.
 
 ## Instalação
 
-1. Baixe o pacote da release mais recente aqui no GitHub.
+1. Baixe o ZIP de instalação (`Som360-*-instalacao.zip`) da
+   [release mais recente](https://github.com/Novasdarthhz/Som360/releases/latest)
+   aqui no GitHub. Ele traz a pasta `Som360` pronta, um LEIA-ME em
+   português e as artes em preto e cinza (capa, fundo e banner) na
+   pasta `artes/`, para usar na sua dash se quiser.
 2. Copie a pasta `Som360` inteira para o pendrive ou HD interno
    (por exemplo, dentro da pasta de jogos/apps da sua dash).
 3. Abra o `default.xex` pela sua dash. Só isso: sem PC, sem mexer em
