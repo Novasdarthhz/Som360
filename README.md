@@ -68,7 +68,8 @@ Feito para todo mundo usar, em qualquer dash.
 - Configurações (botão **Back**): tema escolhível com prévia ao vivo
   (Preto e Cinza é o padrão; também azul, verde, vermelho, roxo,
   laranja e claro), tamanho da interface (Automática/Pequena/
-  Normal, para TV de tubo e telas menores), autoplay e volume
+  Normal) e margem da tela com prévia ao vivo na moldura, para
+  nenhuma TV cortar as bordas, autoplay e volume
   guardados na pasta do app.
 
 - HUD em português, navegação completa no controle:
@@ -136,11 +137,12 @@ Só entra como confirmado o que foi testado de verdade:
 - As capas das listas carregam só as que aparecem na tela (com folga
   mínima de rolagem) e ficam em cache na pasta do app.
 
-- A interface é desenhada em 720p e escalada para a TV: em TV de
-  tubo ou tela menor (480i/480p, 4:3) ela encaixa inteira, sem
-  cortar, com margem contra o corte das bordas (overscan). Ajuste
-  em Configurações > Tamanho da interface (Automática, Pequena ou
-  Normal) se quiser.
+- A interface é desenhada em 720p e escalada para a TV: o modo
+  Automática reserva margem contra o corte das bordas (overscan)
+  em qualquer resolução, inclusive 720p/1080p, e em TV de tubo ou
+  tela menor (480i/480p, 4:3) encaixa inteira, sem cortar. Se
+  ainda cortar, ajuste em Configurações > Margem da tela até a
+  moldura inteira aparecer.
 
 - **Segundo plano dentro do jogo ainda não existe.** Isso exige um plugin
   residente no DashLaunch e virá depois, com o próprio app oferecendo
