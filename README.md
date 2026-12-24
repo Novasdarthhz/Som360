@@ -264,3 +264,7 @@ key do bootstrap, bootstrap so com UA, sem Accept duplicado e
 segmentos SABR sem cabecalhos X-YouTube, igual a prova. Regras
 v21. Ainda nao confirmado no console do David; sem promessa de
 imunidade.
+
+## Novidades 0.4.56
+
+Fator achado variando um por vez: rajada/historico, nao a forma do pedido. So visionos + ios_producer-cookie SABR, espacadas 2 s, sessao fresca por processo, cookie mesclado como jar, sem Bearer no SABR e sem repetir POST em HTTP 400/403. Provado fora do console: Hail to the King inteira, 4.953.649 bytes, 305,9/305,9 s. Regras v22.
