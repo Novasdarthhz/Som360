@@ -206,7 +206,7 @@ Código próprio, feito do zero. Bibliotecas usadas:
 
 - Letra sincronizada via LRCLIB quando disponível, com crédito na tela.
 
-## Novidades 0.4.43
+## Novidades 0.4.44
 
 O ciclo seguinte acontece na hora prometida no painel e retoma
 do mesmo ponto sozinho, sem apertar play; o painel mostra
@@ -215,3 +215,7 @@ Entram o cliente do próprio catálogo de música com conta
 (WEB_REMIX) e as versões atuais dos clientes de música
 (Android Music 9.51.51 e iOS Music 9.51), com log cliente a
 cliente sem truncar. Regras assinadas v11.
+
+## Novidades 0.4.44
+
+Ataque final ao teto de 1 MiB: escopo da conta ampliado (relogar uma vez), tv_samsung/tv7/embedded/mweb/web com conta, formatos progressivos sondados alem do limite e, se nenhum caminho entregar alem do teto apos 3 ciclos inteiros, tela honesta sem loop infinito mantendo posicao e parcial. Sem promessa de imunidade.
