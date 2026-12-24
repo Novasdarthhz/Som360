@@ -1,7 +1,8 @@
 # Som360
 
 App de música em streaming para **Xbox 360 desbloqueado**: catálogo só de
-músicas para buscar e tocar, sem conta paga e sem baixar MP3 manualmente.
+músicas para buscar e tocar, com conta Google comum (não Premium) e
+sem baixar MP3 manualmente.
 Feito para todo mundo usar, em qualquer dash.
 
 > Projeto não oficial, sem ligação com Spotify ou YouTube. O catálogo usa a
@@ -10,9 +11,15 @@ Feito para todo mundo usar, em qualquer dash.
 
 ## O que já funciona
 
-- **Início ao abrir**: Continuar ouvindo e Seus favoritos (guardados neste
-  console, sem conta) e as prateleiras públicas de **mixes e playlists**
-  do catálogo. Abrir um mix/playlist mostra as faixas; tocar uma música
+- **Conta Google obrigatória ao abrir** (conta comum, não Premium): sem
+  conta ligada, o app mostra um código para digitar em
+  google.com/device no celular antes de usar o catálogo. O código fica
+  válido com contagem na tela, renova sozinho se expirar e falha de rede
+  tenta de novo sem matar o fluxo. Música em **cache completo** toca sem
+  rede e sem conta (X na tela da conta).
+- **Início com conta ligada**: Continuar ouvindo e Seus favoritos
+  (guardados neste console) e as prateleiras públicas de **mixes e
+  playlists** do catálogo. Abrir um mix/playlist mostra as faixas; tocar uma música
   entra na fila da prateleira dela.
 
 - **Explorar**: **Lançamentos**, **Paradas** (álbuns mais ouvidos e top
@@ -151,9 +158,9 @@ Só entra como confirmado o que foi testado de verdade:
 
 ## Limitações atuais
 
-- As prateleiras do Início e do Explorar são as públicas do catálogo sem
-  conta: o que aparece pode variar e não é personalizado pela sua conta
-  (não há conta). Prateleiras de vídeo/podcast ficam fora: só músicas.
+- As prateleiras do Início e do Explorar são as públicas do catálogo: o
+  que aparece pode variar e não é personalizado pela sua conta.
+  Prateleiras de vídeo/podcast ficam fora: só músicas.
 
 - As capas das listas carregam só as que aparecem na tela (com folga
   mínima de rolagem) e ficam em cache na pasta do app.
@@ -171,13 +178,16 @@ Só entra como confirmado o que foi testado de verdade:
   no próximo boot) e só usando slot livre, sem tocar nos seus plugins.
   Nunca instale plugin sem ter como desfazer fora do Xbox.
 
-## Conta opcional
+## Conta Google obrigatória
 
-Se o serviço recusar tudo sem conta (botgate em algumas conexões),
-Configurações > Conta (opcional) mostra um código para digitar em
-google.com/device no celular, com a sua própria conta. A senha nunca
-passa pelo app. O acesso fica em `conta.txt` na pasta do app; sair
-da conta apaga esse arquivo. Sem conta, o app segue como sempre.
+O serviço passou a recusar o uso anônimo em algumas conexões
+(botgate), então a conta virou obrigatória para o catálogo: conta
+Google comum, **não Premium**. Ao abrir sem conta, o app mostra um
+código para digitar em google.com/device no celular, com contagem de
+validade; se expirar, outro código aparece sozinho, e falha de rede
+tenta de novo espaçado. A senha nunca passa pelo app. O acesso fica
+em `conta.txt` na pasta do app; sair da conta apaga esse arquivo e o
+app pede a conta de novo. Cache completo toca sem rede e sem conta.
 
 ## Licenças e créditos
 
