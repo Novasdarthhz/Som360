@@ -219,3 +219,7 @@ cliente sem truncar. Regras assinadas v11.
 ## Novidades 0.4.44
 
 Ataque final ao teto de 1 MiB: escopo da conta ampliado (relogar uma vez), tv_samsung/tv7/embedded/mweb/web com conta, formatos progressivos sondados alem do limite e, se nenhum caminho entregar alem do teto apos 3 ciclos inteiros, tela honesta sem loop infinito mantendo posicao e parcial. Sem promessa de imunidade.
+
+## Novidades 0.4.46
+
+Caminho grande SABR/UMP: protocolo atual dos clientes nos isentos visionos e ios_producer (inclusive variantes com conta), provado fora do console com Hail to the King inteira sem PO token em 2026-12-24. Segmentos montam o mesmo arquivo do cache, retomando do byte guardado; regras assinadas v13. Ainda nao confirmado no console; sem promessa de imunidade.
