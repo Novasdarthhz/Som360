@@ -206,12 +206,12 @@ Código próprio, feito do zero. Bibliotecas usadas:
 
 - Letra sincronizada via LRCLIB quando disponível, com crédito na tela.
 
-## Novidades 0.4.42
+## Novidades 0.4.43
 
-Reserva com teto nunca é o caminho final enquanto houver cliente
-ou formato não tentado na música: todos os clientes ativos
-autenticados e anônimos e todos os formatos AAC são tentados e
-registrados por música, sonda inconclusiva não vira "sem teto", e
-se parar, um ciclo novo espaçado retoma do mesmo ponto sozinho,
-sem apertar play. Painel com código, cliente, teto e próximo
-passo, inteiro e legível.
+O ciclo seguinte acontece na hora prometida no painel e retoma
+do mesmo ponto sozinho, sem apertar play; o painel mostra
+quantos cliente+formato já foram tentados e em que ciclo.
+Entram o cliente do próprio catálogo de música com conta
+(WEB_REMIX) e as versões atuais dos clientes de música
+(Android Music 9.51.51 e iOS Music 9.51), com log cliente a
+cliente sem truncar. Regras assinadas v11.
