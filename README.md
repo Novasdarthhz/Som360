@@ -68,9 +68,13 @@ Feito para todo mundo usar, em qualquer dash.
   rede: capa, letra, fila e miniaturas esperam uma folga maior do áudio
   antes de disputar a conexão. Se a conexão cair no meio, o app reconecta
   espaçado na mesma URL e continua do byte exato, sem perder o já baixado
-  e sem chamar o resolvedor; só recusa repetida do stream resolve um
-  stream novo. Se o serviço recusar tudo temporariamente, a posição fica
-  guardada e o app retoma sozinho quando ele liberar, sem apertar play.
+  e sem chamar o resolvedor; recusa de download resolve um stream novo
+  espaçado e retoma do byte guardado, sem teto e sem apertar play. Se o
+  serviço recusar tudo temporariamente, a sessão é renovada inteira
+  (visitor + cookies), a tela mostra a próxima tentativa automática
+  (esperas crescentes, sem promessa falsa) e a música começa ou retoma
+  sozinha quando ele liberar. A letra sincronizada destaca pela posição
+  realmente ouvida, com offset e calibração de deriva.
   A posição exibida é a real (ou 0:00 enquanto não carrega, nunca
   além da duração), capa e letra já baixadas voltam do cache na
   troca de faixa e, esperando a música carregar, a tela diz
