@@ -64,6 +64,9 @@ Feito para todo mundo usar, em qualquer dash.
   que o destaque é estimado).
 - Toca em streaming: começa após poucos segundos de buffer e baixa o resto
   enquanto toca. Música já escutada toca do cache, sem baixar de novo.
+  Se a conexão cair no meio, o app tenta reconectar e continuar de onde
+  parou; se não der, o erro aparece inteiro num painel próprio, sem cobrir
+  os controles, e o play tenta de novo da mesma posição.
 
 - Configurações (botão **Back**): tema escolhível com prévia ao vivo
   (Preto e Cinza é o padrão; também azul, verde, vermelho, roxo,
