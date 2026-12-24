@@ -268,3 +268,7 @@ imunidade.
 ## Novidades 0.4.56
 
 Fator achado variando um por vez: rajada/historico, nao a forma do pedido. So visionos + ios_producer-cookie SABR, espacadas 2 s, sessao fresca por processo, cookie mesclado como jar, sem Bearer no SABR e sem repetir POST em HTTP 400/403. Provado fora do console: Hail to the King inteira, 4.953.649 bytes, 305,9/305,9 s. Regras v22.
+
+## Novidades 0.4.57
+
+Botao de desligar no pe do trilho funcional: seta esquerda ate o trilho, desce ate Desligar e A abre o menu com Reiniciar o app (fecha e abre o Som360 pelo launcher) e Desligar (volta pra dash); B cancela. Correcao de reproducao da 0.4.56 mantida. Regras v22.
