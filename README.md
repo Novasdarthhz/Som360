@@ -223,3 +223,7 @@ Ataque final ao teto de 1 MiB: escopo da conta ampliado (relogar uma vez), tv_sa
 ## Novidades 0.4.47
 
 Caminho grande SABR/UMP: protocolo atual dos clientes nos isentos visionos e ios_producer (inclusive variantes com conta), provado fora do console com Hail to the King inteira sem PO token em 2026-12-24. Segmentos montam o mesmo arquivo do cache, retomando do byte guardado; regras assinadas v13. Ainda nao confirmado no console; sem promessa de imunidade.
+
+## Novidades 0.4.48
+
+Barra real com baixado %, troca SABR em segundo plano sem pausar download/som, fila enxuta apos formas SABR, motivo de cada forma recusada no painel/log, proxima pre-resolvida: pular inicia direto sem Reconectando quando nao e erro. Regras v15. Ainda nao confirmado no console; sem promessa de imunidade.
