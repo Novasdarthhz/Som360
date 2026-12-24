@@ -144,6 +144,11 @@ Só entra como confirmado o que foi testado de verdade:
   funcionar em qualquer dash e desbloqueio, mas ainda **não confirmado**
   em teste real. Relatos ajudam.
 
+- **Largada leve**: a sessão fica guardada na pasta do app, a busca
+  agrupada usa poucas chamadas e o play tem prioridade sobre
+  miniaturas e extras, para a primeira música entrar rápido sem
+  excesso de tentativas no serviço.
+
 ## Limitações atuais
 
 - As prateleiras do Início e do Explorar são as públicas do catálogo sem
