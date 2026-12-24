@@ -171,6 +171,14 @@ Só entra como confirmado o que foi testado de verdade:
   no próximo boot) e só usando slot livre, sem tocar nos seus plugins.
   Nunca instale plugin sem ter como desfazer fora do Xbox.
 
+## Conta opcional
+
+Se o serviço recusar tudo sem conta (botgate em algumas conexões),
+Configurações > Conta (opcional) mostra um código para digitar em
+google.com/device no celular, com a sua própria conta. A senha nunca
+passa pelo app. O acesso fica em `conta.txt` na pasta do app; sair
+da conta apaga esse arquivo. Sem conta, o app segue como sempre.
+
 ## Licenças e créditos
 
 Código próprio, feito do zero. Bibliotecas usadas:
