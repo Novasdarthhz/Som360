@@ -248,6 +248,6 @@ Novidades 0.4.52: fila enxuta de 5 formas SABR provadas (a rajada de 41 clientes
 
 - 0.4.52 (2026-12-24): regras v18 aplicadas de verdade (parser lia a versao texto do primeiro cliente; painel regras v0), fila enxuta embutida sem regras baixadas, e POST repete uma vez em conexao nova apos roteador/Wi-Fi reiniciado (http/transp nas formas SABR).
 
-## Novidades 0.4.53
+## Novidades 0.4.54
 
 sabr 0/0 corrigido: chamada na espera entre ciclos nao apaga as formas SABR tentadas nem conta como ciclo; painel mostra as formas tentadas de verdade. Regras v19.
