@@ -272,3 +272,14 @@ Fator achado variando um por vez: rajada/historico, nao a forma do pedido. So vi
 ## Novidades 0.4.57
 
 Botao de desligar no pe do trilho funcional: seta esquerda ate o trilho, desce ate Desligar e A abre o menu com Reiniciar o app (fecha e abre o Som360 pelo launcher) e Desligar (volta pra dash); B cancela. Correcao de reproducao da 0.4.56 mantida. Regras v22.
+
+## Novidades 0.4.58
+
+Correcao da recusa de login nas formas com cookie: as formas
+SABR sem cookie (visionos visitor-sem-cookie e ios_producer
+sem visitor/sem cookie, provadas drenando musica inteira fora
+do console) entram primeiro, depois as com cookie, espacadas
+2 s. Sessao do player separada da do catalogo e nova apos
+ciclo com LOGIN_REQUIRED; a conta so e chamada depois das
+formas anonimas. Regras v23. Ainda nao confirmado no console
+do David; servico nao oficial, sem promessa de imunidade.
