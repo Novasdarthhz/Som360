@@ -63,10 +63,15 @@ Feito para todo mundo usar, em qualquer dash.
   posição real (quando a fonte não tem sincronizada, a tela avisa
   que o destaque é estimado).
 - Toca em streaming: começa após poucos segundos de buffer e baixa o resto
-  enquanto toca. Música já escutada toca do cache, sem baixar de novo.
-  Se a conexão cair no meio, o app tenta reconectar e continuar de onde
-  parou; se não der, o erro aparece inteiro num painel próprio, sem cobrir
-  os controles, e o play tenta de novo da mesma posição.
+  enquanto toca, em trechos pequenos. Música já escutada toca do cache, sem
+  baixar de novo. O áudio tem prioridade de rede: capa pequena entra logo
+  depois do buffer seguro, e letra, fila e miniaturas esperam a vez, para
+  não disputarem a conexão com a música. Se a conexão cair no meio, o app
+  reconecta espaçado e continua do byte exato, sem perder o já baixado; se
+  o serviço recusar, resolve um stream novo. Se mesmo assim parar, a tela
+  diz o motivo (queda de rede, conexão lenta demais ou recusa do serviço)
+  num painel próprio, sem cobrir os controles, e o play tenta de novo da
+  mesma posição.
 
 - Configurações (botão **Back**): tema escolhível com prévia ao vivo
   (Preto e Cinza é o padrão; também azul, verde, vermelho, roxo,
