@@ -71,6 +71,11 @@ Feito para todo mundo usar, em qualquer dash.
   e sem chamar o resolvedor; só recusa repetida do stream resolve um
   stream novo. Se o serviço recusar tudo temporariamente, a posição fica
   guardada e o app retoma sozinho quando ele liberar, sem apertar play.
+  A posição exibida é a real (ou 0:00 enquanto não carrega, nunca
+  além da duração), capa e letra já baixadas voltam do cache na
+  troca de faixa e, esperando a música carregar, a tela diz
+  aguardando em vez de indisponível. A reconexão mostra o
+  progresso baixado e para com o motivo se não avançar.
 
 - Configurações (botão **Back**): tema escolhível com prévia ao vivo
   (Preto e Cinza é o padrão; também azul, verde, vermelho, roxo,
