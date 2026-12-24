@@ -229,3 +229,16 @@ Caminho grande SABR/UMP: protocolo atual dos clientes nos isentos visionos e ios
 Barra real com baixado %, troca SABR em segundo plano sem pausar download/som, fila enxuta apos formas SABR, motivo de cada forma recusada no painel/log, proxima pre-resolvida: pular inicia direto sem Reconectando quando nao e erro. Regras v16. Ainda nao confirmado no console; sem promessa de imunidade.
 
 Novidades 0.4.49: forma SABR cookie-sem-visitor (modo 3), provada fora do console em 2026-12-24, nas formas anonimas e com conta; diagnostico de cookies corrigido.
+
+## Novidades 0.4.50
+
+Ataque ao teto de 21% (1 MiB): SABR tambem nos clientes com
+conta (android/iOS/vr/musica) e sessao renovada na troca em
+segundo plano, para nao ficar preso na sessao marcada guardada;
+painel diz sabr entrou X de Y formas com motivo das recusadas.
+Capinhas nas cores dos 7 temas: Configuracoes > Tema > X aplica
+capa/fundo/banner do tema olhado na dash (pasta do app e
+importacao da dash reconhecida, backup .bak-som360, nada
+apagado). ZIP Som360-Capinhas-Todas-as-Cores.zip com as 21
+artes para compartilhar. Regras v16. Ainda nao confirmado no
+console; sem promessa de imunidade.
