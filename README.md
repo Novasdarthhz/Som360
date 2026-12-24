@@ -205,3 +205,13 @@ Código próprio, feito do zero. Bibliotecas usadas:
 - Pacote de CAs da Mozilla via curl.se (MPL-2.0).
 
 - Letra sincronizada via LRCLIB quando disponível, com crédito na tela.
+
+## Novidades 0.4.42
+
+Reserva com teto nunca é o caminho final enquanto houver cliente
+ou formato não tentado na música: todos os clientes ativos
+autenticados e anônimos e todos os formatos AAC são tentados e
+registrados por música, sonda inconclusiva não vira "sem teto", e
+se parar, um ciclo novo espaçado retoma do mesmo ponto sozinho,
+sem apertar play. Painel com código, cliente, teto e próximo
+passo, inteiro e legível.
