@@ -248,6 +248,19 @@ Novidades 0.4.52: fila enxuta de 5 formas SABR provadas (a rajada de 41 clientes
 
 - 0.4.52 (2026-12-24): regras v18 aplicadas de verdade (parser lia a versao texto do primeiro cliente; painel regras v0), fila enxuta embutida sem regras baixadas, e POST repete uma vez em conexao nova apos roteador/Wi-Fi reiniciado (http/transp nas formas SABR).
 
-## Novidades 0.4.54
+## Novidades 0.4.55
 
 sabr 0/0 corrigido: chamada na espera entre ciclos nao apaga as formas SABR tentadas nem conta como ciclo; painel mostra as formas tentadas de verdade. Regras v19.
+
+## Novidades 0.4.55 (forma provada)
+
+Foto sabr 0/17 http=10: a fila tentava formas nunca provadas
+(visionos sem cookie, ios_producer sem visitor e sem cookie) e
+formas com conta que tomam HTTP 400. A prova que drena SABR
+inteiro usa sessao com cookies sempre: visionos visitor+cookies
+e ios_producer cookie-sem-visitor entram primeiro, sessao fresca
+uma vez por processo em vez da guardada marcada, WEB_REMIX com
+key do bootstrap, bootstrap so com UA, sem Accept duplicado e
+segmentos SABR sem cabecalhos X-YouTube, igual a prova. Regras
+v21. Ainda nao confirmado no console do David; sem promessa de
+imunidade.
