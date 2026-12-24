@@ -1,7 +1,7 @@
 # Som360
 
 App de música em streaming para **Xbox 360 desbloqueado**: catálogo só de
-músicas para buscar e tocar, com conta Google comum (não Premium) e
+músicas para buscar e tocar, sem conta obrigatória e
 sem baixar MP3 manualmente.
 Feito para todo mundo usar, em qualquer dash.
 
@@ -11,13 +11,10 @@ Feito para todo mundo usar, em qualquer dash.
 
 ## O que já funciona
 
-- **Conta Google obrigatória ao abrir** (conta comum, não Premium): sem
-  conta ligada, o app mostra um código para digitar em
-  google.com/device no celular antes de usar o catálogo. O código fica
-  válido com contagem na tela, renova sozinho se expirar e falha de rede
-  tenta de novo sem matar o fluxo. Música em **cache completo** toca sem
-  rede e sem conta (X na tela da conta).
-- **Início com conta ligada**: Continuar ouvindo e Seus favoritos
+- **Sem conta obrigatória** (0.4.59): o play vai direto na forma
+  provada, sem conta, bootstrap nem extras antes. Conta Google
+  comum segue opcional nas Configurações.
+- **Início**: Continuar ouvindo e Seus favoritos
   (guardados neste console) e as prateleiras públicas de **mixes e
   playlists** do catálogo. Abrir um mix/playlist mostra as faixas; tocar uma música
   entra na fila da prateleira dela.
@@ -178,16 +175,13 @@ Só entra como confirmado o que foi testado de verdade:
   no próximo boot) e só usando slot livre, sem tocar nos seus plugins.
   Nunca instale plugin sem ter como desfazer fora do Xbox.
 
-## Conta Google obrigatória
+## Conta Google opcional
 
-O serviço passou a recusar o uso anônimo em algumas conexões
-(botgate), então a conta virou obrigatória para o catálogo: conta
-Google comum, **não Premium**. Ao abrir sem conta, o app mostra um
-código para digitar em google.com/device no celular, com contagem de
-validade; se expirar, outro código aparece sozinho, e falha de rede
-tenta de novo espaçado. A senha nunca passa pelo app. O acesso fica
-em `conta.txt` na pasta do app; sair da conta apaga esse arquivo e o
-app pede a conta de novo. Cache completo toca sem rede e sem conta.
+Desde a 0.4.59 a conta não trava abertura, busca nem o play: a
+primeira chamada é a forma provada sem conta, sem bootstrap e sem
+extras antes. A conta Google comum (não Premium) segue opcional
+nas Configurações, por código/QR no celular; a senha nunca passa
+pelo app e o acesso fica em `conta.txt` na pasta do app.
 
 ## Licenças e créditos
 
@@ -273,7 +267,7 @@ Fator achado variando um por vez: rajada/historico, nao a forma do pedido. So vi
 
 Botao de desligar no pe do trilho funcional: seta esquerda ate o trilho, desce ate Desligar e A abre o menu com Reiniciar o app (fecha e abre o Som360 pelo launcher) e Desligar (volta pra dash); B cancela. Correcao de reproducao da 0.4.56 mantida. Regras v22.
 
-## Novidades 0.4.58
+## Novidades 0.4.59
 
 Correcao da recusa de login nas formas com cookie: as formas
 SABR sem cookie (visionos visitor-sem-cookie e ios_producer
