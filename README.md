@@ -281,7 +281,7 @@ do David; servico nao oficial, sem promessa de imunidade.
 
 Devolvido o que a 0.4.59 removeu (mesmo enxuto nao passou no console do David): conta Google comum obrigatoria como estava e validada na abertura, extras capa/letra ja na troca e fila/relacionados apos buffer seguro, pre-resolver a proxima faixa e formas com cookie/conta pelo SABR/reserva direta depois das anonimas. A primeira chamada continua a forma pura sem visitor/sem cookie. Regras v25. Ainda nao confirmado no console do David; servico nao oficial, sem promessa de imunidade.
 
-## Novidades 0.4.61
+## Novidades 0.4.62
 
 Auditoria do caminho autenticado: o Bearer do device code só
 vale na família TV, a forma `tv-conta` 5.x não entrega
@@ -294,9 +294,11 @@ conta passarem do teto nesta conexão, entra como **última
 reserva** o proxy local (`local=true`) de instância pública
 compatível com Invidious Companion: busca pelo IP da
 instância, sem conta/cookie/visitor, aceito só com sonda além
-de 1 MiB; a lista vai nas regras assinadas v26 e pode ser
+de 1 MiB; a lista vai nas regras assinadas v27 e pode ser
 trocada/desligada sem nova versão. Provado fora do console em
 2026-12-25 drenando uma música inteira (3.856.360 de
 3.856.360 bytes em Range). Instância pública pode falhar ou
 limitar; sem promessa de imunidade. Quem toca limpo nunca
 chama o proxy.
+
+Sonda de teto em 2 MiB (1 MiB dava falso sem-teto).
