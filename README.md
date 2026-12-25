@@ -1,8 +1,8 @@
 # Som360
 
 App de música em streaming para **Xbox 360 desbloqueado**: catálogo só de
-músicas para buscar e tocar, sem conta obrigatória e
-sem baixar MP3 manualmente.
+músicas para buscar e tocar, com conta Google comum
+(não Premium) por código/QR no celular, sem baixar MP3 manualmente.
 Feito para todo mundo usar, em qualquer dash.
 
 > Projeto não oficial, sem ligação com Spotify ou YouTube. O catálogo usa a
@@ -11,9 +11,9 @@ Feito para todo mundo usar, em qualquer dash.
 
 ## O que já funciona
 
-- **Sem conta obrigatória** (0.4.59): o play vai direto na forma
-  provada, sem conta, bootstrap nem extras antes. Conta Google
-  comum segue opcional nas Configurações.
+- **Play direto na forma provada primeiro**, sem bootstrap nem
+  extras antes; conta Google comum obrigatória validada na
+  abertura (cache completo toca sem conta).
 - **Início**: Continuar ouvindo e Seus favoritos
   (guardados neste console) e as prateleiras públicas de **mixes e
   playlists** do catálogo. Abrir um mix/playlist mostra as faixas; tocar uma música
@@ -175,13 +175,12 @@ Só entra como confirmado o que foi testado de verdade:
   no próximo boot) e só usando slot livre, sem tocar nos seus plugins.
   Nunca instale plugin sem ter como desfazer fora do Xbox.
 
-## Conta Google opcional
+## Conta Google
 
-Desde a 0.4.59 a conta não trava abertura, busca nem o play: a
-primeira chamada é a forma provada sem conta, sem bootstrap e sem
-extras antes. A conta Google comum (não Premium) segue opcional
-nas Configurações, por código/QR no celular; a senha nunca passa
-pelo app e o acesso fica em `conta.txt` na pasta do app.
+Conta Google comum (não Premium) obrigatória, por código/QR no
+celular; a senha nunca passa pelo app e o acesso fica em
+`conta.txt` na pasta do app. Música já completa no cache toca
+sem conta pelo X na tela da conta.
 
 ## Licenças e créditos
 
@@ -281,3 +280,23 @@ do David; servico nao oficial, sem promessa de imunidade.
 ## Novidades 0.4.60
 
 Devolvido o que a 0.4.59 removeu (mesmo enxuto nao passou no console do David): conta Google comum obrigatoria como estava e validada na abertura, extras capa/letra ja na troca e fila/relacionados apos buffer seguro, pre-resolver a proxima faixa e formas com cookie/conta pelo SABR/reserva direta depois das anonimas. A primeira chamada continua a forma pura sem visitor/sem cookie. Regras v25. Ainda nao confirmado no console do David; servico nao oficial, sem promessa de imunidade.
+
+## Novidades 0.4.61
+
+Auditoria do caminho autenticado: o Bearer do device code só
+vale na família TV, a forma `tv-conta` 5.x não entrega
+`serverAbrStreamingUrl` (só a reserva direta com teto de
+1 MiB) e as formas com conta não-TV tomavam HTTP 400 gastando
+a fila antes dela. Agora `tv7-conta` (TVHTML5 7.x) é a
+primeira autenticada, as inválidas saíram da fila e o backoff
+do SABR é respeitado. Se nem os isentos anônimos nem a TV com
+conta passarem do teto nesta conexão, entra como **última
+reserva** o proxy local (`local=true`) de instância pública
+compatível com Invidious Companion: busca pelo IP da
+instância, sem conta/cookie/visitor, aceito só com sonda além
+de 1 MiB; a lista vai nas regras assinadas v26 e pode ser
+trocada/desligada sem nova versão. Provado fora do console em
+2026-12-25 drenando uma música inteira (3.856.360 de
+3.856.360 bytes em Range). Instância pública pode falhar ou
+limitar; sem promessa de imunidade. Quem toca limpo nunca
+chama o proxy.
