@@ -277,3 +277,7 @@ do console) entram primeiro, depois as com cookie, espacadas
 ciclo com LOGIN_REQUIRED; a conta so e chamada depois das
 formas anonimas. Regras v23. Ainda nao confirmado no console
 do David; servico nao oficial, sem promessa de imunidade.
+
+## Novidades 0.4.60
+
+Devolvido o que a 0.4.59 removeu (mesmo enxuto nao passou no console do David): conta Google comum obrigatoria como estava e validada na abertura, extras capa/letra ja na troca e fila/relacionados apos buffer seguro, pre-resolver a proxima faixa e formas com cookie/conta pelo SABR/reserva direta depois das anonimas. A primeira chamada continua a forma pura sem visitor/sem cookie. Regras v25. Ainda nao confirmado no console do David; servico nao oficial, sem promessa de imunidade.
