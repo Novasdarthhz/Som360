@@ -432,3 +432,21 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
 - Teste: atualizar pelo app; quem já tinha o plugin, atualizar o
   arquivo na tela do plugin e reiniciar (duas vezes se nada
   tocava); tocar 1 minuto no app, voltar pra dash, esperar 15 s.
+
+## Novidades 0.4.76
+
+- **Plugin v8: menu Back+LB que não abria** (relato do autor:
+  música tocando em segundo plano, nenhum menu/aviso ao apertar
+  Back+LB). O plugin resolvia controle e aviso na tela uma vez
+  só, logo no boot; se falhasse naquele instante, menu e aviso
+  ficavam mortos até reiniciar, mesmo com o áudio tocando. Agora
+  ele tenta de novo a cada 5 s até conseguir, lê o controle com
+  `XINPUT_FLAG_GAMEPAD` e reserva, mostra um aviso só ao abrir o
+  menu e grava no `Som360Plugin.log` o resultado da leitura do
+  controle por usuário e os botões vistos — se ainda não abrir,
+  o log diz onde parou. Sem hook/patch novo.
+- Para testar: atualizar pelo app; quem já tem o plugin,
+  Configurações > Segundo plano (plugin) > Atualizar o arquivo
+  do plugin, reiniciar uma vez, tocar uma música, sair pra dash
+  e apertar Back+LB. Se não abrir, mandar o `Som360Plugin.log`.
+- Regras v28. Quem já tem atualiza por dentro do app.
