@@ -751,3 +751,21 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   Arquivo certo: `som360.log` da pasta, não `default.log`.
 - Plugin v21, regras v29. Quem já tem o plugin atualiza o
   arquivo dele na mesma tela e reinicia uma vez.
+
+## Novidades 0.4.90 — plugin v22 (menu desenhado encadeado)
+
+- Menu desenhado + captura encadeados com o detour exato
+  ja presente (provavel GodStix): so kernel 2.0.17559.0 e
+  destinos exatos da sonda, anterior chamado primeiro uma
+  vez, divergencia recusa sem escrever nada e fica na
+  notificacao. LB+RB abre/fecha; aberto, A/B/setas/LT/RT/
+  volume sao do menu e nao mexem na dash/jogo; fechado,
+  botoes vao ao jogo. Pop-up desenhado no canto quando o
+  caminho encadeado esta ativo; XNotify de reserva.
+- Loop Reconectando a 0,00% (caso dege) corrigido: link
+  final longo da reserva proxy nao e mais cortado em
+  silencio, falha sem progresso gira de servidor e tem
+  teto honesto; diagnostico mostra o ultimo erro.
+- Plugin v22, regras v29. Quem ja tem o plugin atualiza o
+  arquivo dele em Configuracoes > Segundo plano e
+  reinicia uma vez. Ainda nao provado em console real.
