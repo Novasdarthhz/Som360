@@ -729,3 +729,25 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   `som360-plugin-sonda.txt` da pasta do app (agora tem que
   existir) e o `Som360Plugin.log` da raiz se houver. Nada
   ativado em console nenhum por nós; `launch.ini` intocado.
+
+## Novidades 0.4.89 — plugin v21 (sonda na tela)
+
+- **Veredito da sonda na tela**: Configurações > Segundo
+  plano (plugin) mostra o resumo da sonda da própria pasta
+  (A detalha desenho/controle/destino/estabilidade), sem
+  caçar arquivo. A sonda real provou VdSwap e
+  XamInputGetState já em detour para `0x91D6xxxx` (provável
+  GodStix): menu desenhado/captura não ligam por cima sem
+  encadear hook alheio, então o menu fica na notificação,
+  com segurança. Sem hook novo.
+- **Ponteiro de pasta**: o app grava
+  `Som360Plugin-pasta.txt` na raiz dos dispositivos que
+  alcança; o plugin lê no máximo 5 raízes fixas, valida e
+  usa essa pasta com prioridade só se houver fila nossa lá.
+  Sem varredura de diretório; cópia em pasta de instalação
+  extraída não se perde de outra cópia.
+- **Diagnóstico de carregamento** em Configurações: última
+  forma/reserva, resultado, teto e tentativas, para foto.
+  Arquivo certo: `som360.log` da pasta, não `default.log`.
+- Plugin v21, regras v29. Quem já tem o plugin atualiza o
+  arquivo dele na mesma tela e reinicia uma vez.
