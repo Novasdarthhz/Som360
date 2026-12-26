@@ -416,3 +416,19 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   executável fora do Xbox, desinstalar pelo app. Não remova
   outros plugins por causa disto.
 - Regras v28. Quem já tem atualiza por dentro do app.
+
+## Novidades 0.4.75
+
+- Instalador do plugin: arquivo diferente num destino não trava
+  mais a instalação (é pulado, sem sobrescrever; as reservas
+  seguintes tentam) e cópia parcial nossa é completada. Quem já
+  tem o plugin instalado atualiza o arquivo em Configurações >
+  Segundo plano (plugin), com o antigo guardado e sem editar o
+  `launch.ini`.
+- Plugin v7: o marcador de boot não mata mais o plugin para
+  sempre (pula um boot só), a fila é assumida depois de sair do
+  app, janela de 4 músicas pré-decodificadas, streaming só com
+  cache completo e logs de diagnóstico no app e no plugin.
+- Teste: atualizar pelo app; quem já tinha o plugin, atualizar o
+  arquivo na tela do plugin e reiniciar (duas vezes se nada
+  tocava); tocar 1 minuto no app, voltar pra dash, esperar 15 s.
