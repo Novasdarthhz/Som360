@@ -685,3 +685,47 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   volta) uma vez e manda o `som360-plugin-sonda.txt` da pasta
   do app. Nada ativado em console nenhum por nós;
   `launch.ini` intocado.
+
+## Novidades 0.4.88 — plugin v20 (marcador não mata em silêncio)
+
+- Relato na 0.4.87: depois de atualizar e reiniciar, sem
+  música na dash, sem menu LB+RB, sem notificação e sem
+  `som360-plugin-sonda.txt` na pasta do app. Causa provável
+  no código (não provada em hardware): o marcador de boot
+  era criado a cada boot e apagado só após 120 s vivo;
+  reiniciar rápido para testar a atualização deixava o
+  marcador e o boot seguinte retornava cedo em silêncio
+  total — os 4 sintomas juntos.
+- Boot curto normal e boot travado não dá para distinguir
+  com segurança pelo que o plugin enxerga (a thread roda com
+  a dash travada; o relógio não prova travamento), então a
+  decisão registrada no código (`marcador_boot.h`): **um
+  boot curto sozinho nunca pula o seguinte**. Só 2 curtos
+  seguidos pulam um boot, e esse pulo não é silencioso:
+  patch XNotify existente + resolver xam + aviso na tela
+  para reiniciar uma vez + sonda na pasta do app explicando
+  (achada somente-leitura pela fila/estado existentes, sem
+  criar arquivo em pasta errada). O pulo consome o marcador;
+  o boot seguinte volta sozinho. Recuperação de verdade
+  continua sendo o pendrive de resgate.
+- Vida do marcador: 120 s → **45 s vivo** no loop (com os
+  20 s de sono inicial, ~65 s desde a carga: tempo de a dash
+  subir e o boas-vindas aparecer), ou menos: apaga assim que
+  o boot prova saúde (troca de título ou heartbeat do app).
+  Marcador antigo vazio (formato v19) vale graça.
+- Sonda mesmo sem fila válida: fila que existe mas não
+  valida (-1) numa pasta candidata grava o
+  `som360-plugin-sonda.txt` ali uma vez dizendo isso (antes
+  a pasta só era achada com fila válida e a sonda nunca
+  saía); cabeçalho ganhou `boot_pulado`, `marcador_curtos`
+  e `fila`.
+- Menu/botões iguais aos da 0.4.85 (LB+RB, L3/LT/RT). Sem
+  hook novo, sem menu desenhado/captura nesta versão; patch
+  XNotify existente fica.
+- Plugin v20, regras v29. Quem já tem o plugin atualiza o
+  arquivo em Configurações > Segundo plano (plugin),
+  reinicia uma vez, espera a dash, toca, sai pra dash e
+  aperta LB+RB; se falhar, manda o
+  `som360-plugin-sonda.txt` da pasta do app (agora tem que
+  existir) e o `Som360Plugin.log` da raiz se houver. Nada
+  ativado em console nenhum por nós; `launch.ini` intocado.
