@@ -602,3 +602,30 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   continua) e aperte LB+RB. Se algo falhar, mande o
   `Som360Plugin.log` da raiz do pendrive/HD. Nada ativado em
   console nenhum por nós; `launch.ini` intocado.
+
+## Novidades 0.4.85 — plugin v17 (passo único, sem menu desenhado ainda)
+
+- **Áudio na dash**: frames em rotação 4 → 16 (com 4, a
+  rotação de ~21 ms igualava o atraso do sistema e o callback
+  podia sobrescrever frame ainda na fila do driver) e anel
+  pré-enchido (~0,68 s) antes de tocar.
+- **Menu sem mexer na dash**: sem hook no XInput não dá para
+  suprimir a entrada da dash (captura total = painel
+  desenhado/hook, etapa futura), então os comandos saíram de
+  A/B/setas: **LB+RB** abre/fecha, **L3** pausa/retoma (ao
+  soltar), **LT** anterior, **RT** próxima, **segurar
+  L3+LT/RT** volume. A/B/setas/X/Y/Start/Back/R3 não geram
+  comando com o menu aberto. No jogo, LT/RT/L3 chegam ao jogo
+  também.
+- **Aviso curto**: título truncado e controles abreviados.
+  Centralizar de verdade é o painel desenhado; o aviso do
+  sistema (XNotify) tem posição própria.
+- **Reassumir/largada**: janela de app aberto 8 → 6 s,
+  episódio de re-registro em +1 s com backoff 2/4/8 (só com
+  callback parado ≥2 s), episódio esgotado limpo ao reassumir
+  e em comando de tocar, log do tempo até assumir/tocar e
+  log decisivo de sem-áudio a cada 10 s.
+- Plugin v17, regras v29. Quem já tem o plugin atualiza o
+  arquivo em Configurações > Segundo plano (plugin) e
+  reinicia uma vez. Nada ativado em console nenhum por nós;
+  `launch.ini` intocado. Só o console confirma.
