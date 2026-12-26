@@ -657,3 +657,31 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   reinicia uma vez, toca, sai pra dash, entra num jogo (ou
   volta) uma vez e manda o `Som360Plugin.log`. Nada ativado
   em console nenhum por nós; `launch.ini` intocado.
+
+## Novidades 0.4.87 — plugin v19 (sonda na pasta do app)
+
+- Na 0.4.86 o log da sonda não foi achado: as linhas
+  `sonda-vdswap`/`sonda-xinput` só iam para o
+  `Som360Plugin.log` da **raiz** do primeiro dispositivo
+  gravável, enquanto o `som360-plugin-estado.txt` na pasta do
+  app provou o plugin vivo (heartbeat 327). Correção sem
+  hook/patch novo: as mesmas linhas ficam guardadas em
+  memória e são gravadas também em
+  **`som360-plugin-sonda.txt` na pasta do app**, ao lado da
+  fila/estado, quando a pasta é achada e de novo após a
+  segunda sonda. O cabeçalho traz versão do plugin, caminho
+  do log da raiz escolhido (ou a falha/status de cada
+  candidato), pasta do app e estado/heartbeat.
+- `iniciar_log` não assume mais sucesso do
+  `xsdk_plugin_log_open` (void, só guarda o ponteiro; o append
+  falhava em silêncio): escreve a primeira linha e relê o
+  arquivo, tenta o próximo candidato se não gravou, e se
+  nenhum gravar a sonda na pasta ainda sai explicando.
+- Menu/botões iguais aos da 0.4.86 (LB+RB, L3/LT/RT). Nada
+  patchado nesta versão; patch XNotify existente fica.
+- Plugin v19, regras v29. Quem já tem o plugin atualiza o
+  arquivo em Configurações > Segundo plano (plugin),
+  reinicia uma vez, toca, sai pra dash, entra num jogo (ou
+  volta) uma vez e manda o `som360-plugin-sonda.txt` da pasta
+  do app. Nada ativado em console nenhum por nós;
+  `launch.ini` intocado.
