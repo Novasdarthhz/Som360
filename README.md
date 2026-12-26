@@ -445,8 +445,16 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   menu e grava no `Som360Plugin.log` o resultado da leitura do
   controle por usuário e os botões vistos — se ainda não abrir,
   o log diz onde parou. Sem hook/patch novo.
-- Para testar: atualizar pelo app; quem já tem o plugin,
-  Configurações > Segundo plano (plugin) > Atualizar o arquivo
-  do plugin, reiniciar uma vez, tocar uma música, sair pra dash
-  e apertar Back+LB. Se não abrir, mandar o `Som360Plugin.log`.
+- **Próxima que não entrava** (tocou só a escolhida): faixa sem
+  preparo na fila fazia o plugin avançar e ficar em silêncio
+  para sempre. Agora ele pula para a próxima preparada (volta
+  sem repetir a que acabou), abre a seguinte na hora, destrava
+  o fim da faixa se o áudio não drenar e loga fim/próxima/
+  caminho. Sem nenhuma outra preparada, para e diz no log.
+- Para testar as duas coisas: atualizar pelo app; quem já tem o
+  plugin, Configurações > Segundo plano (plugin) > Atualizar o
+  arquivo do plugin, reiniciar uma vez, tocar uma música, sair
+  pra dash, apertar Back+LB e deixar a música acabar pra
+  próxima entrar sozinha. Se algo falhar, mandar o
+  `Som360Plugin.log`.
 - Regras v28. Quem já tem atualiza por dentro do app.
