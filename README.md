@@ -629,3 +629,31 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   arquivo em Configurações > Segundo plano (plugin) e
   reinicia uma vez. Nada ativado em console nenhum por nós;
   `launch.ini` intocado. Só o console confirma.
+
+## Novidades 0.4.86 — plugin v18 (sonda decisiva E1, sem hook novo)
+
+- **Passo calmo**: captura de botões (só vão ao jogo com o
+  menu fechado) e menu desenhado estão em preparação. Antes
+  de qualquer patch, o plugin v18 faz sondas
+  **somente-leitura**, uma vez cada, com log decisivo no
+  `Som360Plugin.log`: `sonda-vdswap` compara as 4 palavras em
+  `0x800C8B90` com as esperadas do XenonFPS (MIT, kernel
+  2.0.17559.0; testado por ele no BadUpdate, ABadAvatar não
+  provado) e loga o veredito; `sonda-xinput` resolve o
+  `XamInputGetState` (ordinal `0x191` + vizinhos), loga as 8
+  palavras da entrada, a classificação (detour de outro
+  plugin? branch nas 4 primeiras?), amostra do usuário 0 e
+  calibração do timebase, repetindo uma vez após troca de
+  título para provar estabilidade.
+- Decisão do hook VdSwap com trampolim especial de 11
+  palavras (a palavra 1 é um `bl` relativo) e captura pura
+  (zeragem preservando retorno/packet, drenagem, deadline
+  fail-open, dono) estão host-testadas, **não ligadas** ao
+  caminho quente. Atribuição MIT do XenonFPS no fonte.
+- Menu/botões iguais aos da 0.4.85 (LB+RB, L3/LT/RT). Nada
+  patchado nesta versão; patch XNotify existente fica.
+- Plugin v18, regras v29. Quem já tem o plugin atualiza o
+  arquivo em Configurações > Segundo plano (plugin),
+  reinicia uma vez, toca, sai pra dash, entra num jogo (ou
+  volta) uma vez e manda o `Som360Plugin.log`. Nada ativado
+  em console nenhum por nós; `launch.ini` intocado.
