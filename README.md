@@ -26,7 +26,9 @@ Feito para todo mundo usar, em qualquer dash.
 
 - **Navegação por seções**: **LB/RB** nas listas troca entre Início,
   Explorar, Buscar, Perfil e Configurações sem parar a música, com o
-  trilho de ícones rotulado à esquerda. Na tela "tocando", LB/RB é
+  trilho de ícones rotulado à esquerda (Início, Explorar, Buscar,
+  Perfil e Armaz. em cima; Config e Desligar embaixo, ícones de
+  contorno fino como na prévia aprovada). Na tela "tocando", LB/RB é
   música anterior/próxima.
 
 - **Armazenamento** (trilho **Armaz.**, ou **Y** na tela da conta):
