@@ -348,3 +348,15 @@ Sonda de teto em 2 MiB (1 MiB dava falso sem-teto).
   console real.
 - Regras v27. Quem já tem atualiza por dentro do app; o arquivo do
   plugin baixa na procura de atualização.
+
+## Novidades 0.4.67
+
+- **Reserva antecipada para quem está marcado**: depois de 3
+  formas falhadas sem nada para tocar, o proxy local tenta cedo
+  em vez de esperar a fila inteira de recusas em 0%; se não
+  entrar, a fila continua e a sonda não repete no mesmo ciclo.
+- Tela de entrada negada explica o "acesso bloqueado" do Google
+  no celular: tentar outra conta Google comum (não de escola,
+  trabalho ou supervisionada); sem conta, X ouve cache completo
+  e Armazenamento.
+- Regras v27. Quem já tem atualiza por dentro do app.
