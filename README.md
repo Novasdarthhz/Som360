@@ -433,6 +433,30 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   arquivo na tela do plugin e reiniciar (duas vezes se nada
   tocava); tocar 1 minuto no app, voltar pra dash, esperar 15 s.
 
+## Novidades 0.4.79
+
+- **Pulando pelo menu só repetia ~3 músicas** (relato do autor
+  na 0.4.78/plugin v10: na dash, L3+R3 + R3 próxima/L3 anterior
+  só alternava entre as mesmas ~3). Causa: o app só
+  pré-decodificava atual+3 para o segundo plano e o plugin,
+  caindo em faixa sem preparo, embrulhava para a próxima
+  preparada — ciclo das mesmas poucas. Correção: o app
+  prepara atual + 16 próximas + 3 anteriores, com orçamento
+  de bytes estimado dos `.s360a` (144 MiB, dentro do cache de
+  200 MB; na prática ~12–16 músicas típicas), só de cache
+  completo ou arquivo local, sem rede/conta; o resumo da fila
+  cobre quais faixas estão preparadas e o log do app mostra
+  "preparadas X/Y". Plugin v11: L3 caindo em faixa sem preparo
+  anda para trás até a anterior preparada, em vez de pular
+  para frente de volta para a que tocava.
+- Quem já tem o plugin: atualize pelo app, depois
+  Configurações > Segundo plano (plugin) > **Atualizar o
+  arquivo do plugin**, **reinicie uma vez**, toque uma música,
+  deixe o app preparar um pouco, saia pra dash e pule várias
+  com **L3+R3 + R3** — não pode repetir as mesmas 3. Só toca
+  em segundo plano música já baixada por completo ou do
+  Armazenamento.
+
 ## Novidades 0.4.78
 
 - **Plugin v10: menu que funcionava mas não aparecia** (relato do
