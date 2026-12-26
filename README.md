@@ -373,3 +373,12 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   a escolha fica só na dash. Cópias genéricas/duplicadas nossas
   saem da galeria com backup `.bak-som360`.
 - Regras v28. Quem já tem atualiza por dentro do app.
+
+## Novidades 0.4.72
+
+- Cópia do plugin corrigida: instalador usa os nomes de drive
+  do xsdk (`usb0:`, `hdd:`) e, se a pasta `plugin\` recusar a
+  cópia, usa a raiz do mesmo dispositivo com a linha
+  acompanhando. Aviso, slot livre, backup e recusa sem
+  recuperação executável continuam iguais.
+- Regras v28. Quem já tem atualiza por dentro do app.
