@@ -433,6 +433,27 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   arquivo na tela do plugin e reiniciar (duas vezes se nada
   tocava); tocar 1 minuto no app, voltar pra dash, esperar 15 s.
 
+## Novidades 0.4.78
+
+- **Plugin v10: menu que funcionava mas não aparecia** (relato do
+  autor na 0.4.77/plugin v9: L3+R3 abre, R3 próxima e L3
+  anterior funcionam, música toca, mas nada aparece na tela).
+  O plugin roda em thread de sistema e o sistema suprime o
+  aviso (XNotify) vindo dela. O plugin v10 libera o aviso com
+  trava de segurança: só no kernel exato esperado
+  (2.0.17559.0) e só se a instrução no endereço for a prevista
+  (branch condicional curto vira incondicional para o mesmo
+  alvo); já liberado por outro plugin, não escreve de novo;
+  qualquer outra coisa, recusa sem tocar em nada e registra a
+  palavra no `Som360Plugin.log`. Recusar não quebra áudio nem
+  comandos, só o aviso segue invisível.
+- Quem já tem o plugin: atualize pelo app, depois
+  Configurações > Segundo plano (plugin) > **Atualizar o
+  arquivo do plugin**, reinicie uma vez, toque uma música, saia
+  pra dash e aperte **L3+R3** — o menu tem que aparecer. Se
+  não aparecer, mande o `Som360Plugin.log` da raiz do
+  pendrive/HD.
+
 ## Novidades 0.4.77
 
 - **Atalho do menu do plugin: L3+R3** (aperte os dois analógicos
