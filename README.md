@@ -518,3 +518,10 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   próxima entrar sozinha. Se algo falhar, mandar o
   `Som360Plugin.log`.
 - Regras v28. Quem já tem atualiza por dentro do app.
+
+## Novidades 0.4.80
+
+- Plugin v12: L3+R3 abre o menu como diálogo nativo do sistema
+  (Pausar/Retomar, Próxima, Anterior, Volume +/-, Fechar), sem
+  toast síncrono ao abrir — corrige o menu invisível e o
+  travamento relatados na 0.4.79.
