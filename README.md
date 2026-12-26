@@ -398,3 +398,21 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   executável continuam iguais. Plugin ainda não provado em
   console real.
 - Regras v28. Quem já tem atualiza por dentro do app.
+
+## Novidades 0.4.74
+
+- **Música local no segundo plano corrigida** (relato de
+  testador: plugin instalado, música do HD tocando no app e
+  parando ao voltar para a dash): a fila do Armazenamento agora
+  entra na fila do plugin e a faixa atual e a próxima são
+  pré-decodificadas do arquivo local (MP3, FLAC, OGG, WAV, WMA,
+  M4A e afins, qualquer taxa de amostragem, reamostrado para
+  48 kHz), igual ao streaming. Comandos do menu Back+LB
+  (pausar, próxima, anterior, volume) valem também no local.
+  Deixe a música tocar um pouco dentro do app antes de sair,
+  para dar tempo de preparar a atual e a próxima.
+- Nada muda nas regras de segurança do plugin: aviso com pior
+  caso, só slot livre, backup conferido, recusa sem recuperação
+  executável fora do Xbox, desinstalar pelo app. Não remova
+  outros plugins por causa disto.
+- Regras v28. Quem já tem atualiza por dentro do app.
