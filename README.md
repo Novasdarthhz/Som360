@@ -364,13 +364,12 @@ Sonda de teto em 2 MiB (1 MiB dava falso sem-teto).
 Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu primeiro, sondas repetidas e nova tentativa no fim da fila). Regras v28.
 
 
-## Novidades 0.4.70
+## Novidades 0.4.71
 
-- Capinha do tema na dash: procura Series360/Aurora também em
-  `apps\` e `Games\`, importa pelo Title ID `5853444B` além do
-  nome `Som360`, grava em todas as dashes encontradas e atualiza
-  os arquivos do pacote `artes/` com backup. Depois de aplicar,
-  fechar e reabrir a dash; na Aurora, Assets > Import. Se a
-  Series360 guardar a capa cinza antiga, escolher imagem própria
-  na página do Som360 apontando para `cover.png` na pasta do app.
+- Todas as cores na galeria Trocar capa da dash: ao abrir, o
+  app deixa `capa-<tema>.png` e `fundo-<tema>.jpg` dos 7 temas
+  na própria pasta. Saiu a opção de aplicar capa no app
+  (Configurações > Tema > X) e a gravação na importação da dash;
+  a escolha fica só na dash. Cópias genéricas/duplicadas nossas
+  saem da galeria com backup `.bak-som360`.
 - Regras v28. Quem já tem atualiza por dentro do app.
