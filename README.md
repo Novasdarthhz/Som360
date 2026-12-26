@@ -382,3 +382,19 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   acompanhando. Aviso, slot livre, backup e recusa sem
   recuperação executável continuam iguais.
 - Regras v28. Quem já tem atualiza por dentro do app.
+
+## Novidades 0.4.73
+
+- Instalador do plugin com reservas para o erro 5 ao copiar
+  para o pendrive do desbloqueio (ABadAvatar, `launch.ini` na
+  raiz do pendrive FAT32): tenta `plugin\` e a raiz do
+  pendrive, depois `hdd:\plugin\` no HD interno e, por
+  último, a própria pasta do app sem cópia; a linha escrita
+  acompanha o destino que funcionou e o erro mostra cada
+  tentativa com o código. Backup ao lado do `launch.ini` ou
+  na pasta do app; edição por temporário ou sobrescrevendo o
+  arquivo existente, sempre conferida.
+- Aviso com pior caso, só slot livre e recusa sem recuperação
+  executável continuam iguais. Plugin ainda não provado em
+  console real.
+- Regras v28. Quem já tem atualiza por dentro do app.
