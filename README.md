@@ -360,3 +360,5 @@ Sonda de teto em 2 MiB (1 MiB dava falso sem-teto).
   trabalho ou supervisionada); sem conta, X ouve cache completo
   e Armazenamento.
 - Regras v27. Quem já tem atualiza por dentro do app.
+
+Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu primeiro, sondas repetidas e nova tentativa no fim da fila). Regras v28.
