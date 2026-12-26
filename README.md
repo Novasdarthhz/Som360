@@ -29,6 +29,17 @@ Feito para todo mundo usar, em qualquer dash.
   trilho de ícones rotulado à esquerda. Na tela "tocando", LB/RB é
   música anterior/próxima.
 
+- **Armazenamento** (trilho **Armaz.**, ou **Y** na tela da conta):
+  lista e toca músicas do **pendrive ou HD** do usuário, na mesma
+  HUD das listas, **sem internet e sem conta**. Navega dispositivos
+  e pastas; **Todas as músicas** procura em todas as pastas do
+  dispositivo. Formatos: MP3, M4A/AAC, FLAC, OGG/Vorbis, Opus, WAV,
+  WMA e ALAC. Toca direto do arquivo, sem copiar para o cache, com
+  título/artista/duração e capa embutida ou da pasta
+  (`cover.jpg`/`folder.jpg`) quando existirem; fila é a lista da
+  pasta, com pausa, −10/+30, anterior/próxima, repetir/aleatório e
+  volume iguais ao streaming.
+
 - Busca completa agrupada com teclado na tela em português (acentos) e
   sugestões enquanto digita: seções de **Músicas, Playlists, Artistas e
   Álbuns** — gênero traz as playlists dele em destaque, banda/cantor traz
