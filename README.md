@@ -566,3 +566,38 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   atualiza o arquivo em Configurações > Segundo plano (plugin)
   e reinicia uma vez. Nada ativado em console nenhum por nós;
   `launch.ini` intocado.
+
+## Novidades 0.4.83 — música na dash, menu sem diálogo
+
+- **Música que não carregava** (relato do degê na 0.4.82): o
+  caminho reserva (proxy) seguia redirect relativo errado e o
+  parser casava `Onion-Location` como `Location`, entrando em
+  loop; corrigido no console e no host. A reserva também tenta
+  sem bootstrap e durante a espera de recusa, começando pelo
+  host que já serviu. Regras v29 continuam valendo. Se
+  continuar, mande o `som360.log` da mesma pasta do app (não o
+  `default.log`).
+- **Música parando ao sair do app** (PIETRK pelo Guide+Y e
+  David na dash): sair do app é troca de título; o plugin v15
+  assume a fila na hora, sem esperar o heartbeat, re-registra
+  o áudio com retry curto enquanto a dash/jogo sobe (inclusive
+  se o registro falhar no meio da troca — antes era silêncio
+  até reiniciar) e só declara fim de faixa com o callback de
+  áudio vivo. Deixe a música tocar um pouco no app antes de
+  sair, para a fila preparar.
+- **Menu que ninguém abria / congelava**: o diálogo nativo do
+  sistema saiu do caminho do menu; volta o aviso na tela
+  (XNotify) + botões físicos, o caminho provado no console.
+  **LB+RB juntos** abre na dash, no jogo e dentro do Som360;
+  dentro do menu A pausa, seta direita próxima, esquerda
+  anterior, cima/baixo volume, B fecha. **Home 2x** em ~700 ms
+  também alterna o menu se o bit Guide chegar ao plugin (o log
+  registra `guide_visto`); Home 1x cede ao sistema e o LB+RB
+  continua principal/reserva. Sem item nosso dentro da Guide
+  (exigiria hook no HUD).
+- Plugin v15, regras v29. Quem já tem o plugin atualiza o
+  arquivo em Configurações > Segundo plano (plugin) e reinicia
+  uma vez; depois toque, saia pra dash (a música continua) e
+  aperte LB+RB. Se algo falhar, mande o `Som360Plugin.log` da
+  raiz do pendrive/HD. Nada ativado em console nenhum por nós;
+  `launch.ini` intocado.
