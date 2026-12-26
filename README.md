@@ -143,8 +143,10 @@ Feito para todo mundo usar, em qualquer dash.
 2. Copie a pasta `Som360` inteira para o pendrive ou HD interno
    (por exemplo, dentro da pasta de jogos/apps da sua dash).
 
-3. Abra o `default.xex` pela sua dash. Só isso: sem PC, sem mexer em
-   `launch.ini`, sem plugin.
+3. Abra o `default.xex` pela sua dash. Só isso: sem PC. O plugin de
+   segundo plano **não** vem instalado; ele só entra se você
+   instalar em Configurações > Segundo plano (plugin), depois do
+   aviso e com recuperação provada.
 
 A partir daí o app se atualiza sozinho de dentro dele, sempre pedindo sua
 confirmação antes. Cache, configurações, favoritos, playlists, histórico
@@ -182,11 +184,17 @@ Só entra como confirmado o que foi testado de verdade:
   ainda cortar, ajuste em Configurações > Margem da tela até a
   moldura inteira aparecer.
 
-- **Segundo plano dentro do jogo ainda não existe.** Isso exige um plugin
-  residente no DashLaunch e virá depois, com o próprio app oferecendo
-  instalar, avisando antes o que muda, o pior caso (a dash pode não abrir
-  no próximo boot) e só usando slot livre, sem tocar nos seus plugins.
-  Nunca instale plugin sem ter como desfazer fora do Xbox.
+- **Plugin de segundo plano (teste, opcional).** O arquivo do plugin
+  vem no pacote e baixa assinado pelo atualizador para a pasta do
+  app — baixar **não** instala nada. Instalar é só em
+  Configurações > Segundo plano (plugin), com aviso antes: slots
+  reais do seu `launch.ini`, só slot livre sem tocar nos seus
+  plugins, backup com nome novo e o pior caso dito (se travar, a
+  dash pode não abrir no próximo boot). Sem recuperação executável
+  fora do Xbox, o instalador recusa e não altera nada. Desinstalar
+  pelo app apaga só a nossa linha. Ainda não provado em console
+  real; quem testar, conte o resultado. Nunca instale plugin sem
+  ter como desfazer.
 
 ## Conta Google
 
@@ -327,3 +335,16 @@ Sonda de teto em 2 MiB (1 MiB dava falso sem-teto).
   áudio ainda) já compila e valida fora do console; ativação só
   com recuperação executável provada.
 - Regras v27. Quem já tem atualiza por dentro do app.
+
+## Novidades 0.4.66
+
+- **Plugin de segundo plano disponível para testadores**, com aviso
+  antes de instalar: arquivo no pacote e download assinado pelo
+  atualizador (baixar não instala), instalador com slots reais,
+  só slot livre, backup distinto, pior caso dito e recusa sem
+  recuperação executável fora do Xbox. Desinstalar pelo app.
+  Menu Back+LB, áudio da fila pré-decodificada, pop-up menor
+  configurável (ficar/sumir e canto). Ainda não provado em
+  console real.
+- Regras v27. Quem já tem atualiza por dentro do app; o arquivo do
+  plugin baixa na procura de atualização.
