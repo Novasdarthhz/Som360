@@ -331,7 +331,7 @@ Sonda de teto em 2 MiB (1 MiB dava falso sem-teto).
 - Configurações > Segundo plano (plugin) em modo inerte: mostra os
   slots reais do `launch.ini` de quem usar e recusa instalar,
   porque o arquivo do plugin não vem nesta versão. Nada é alterado
-  no `launch.ini`. O plugin enxuto (log + fila + menu Back+LB, sem
+  no `launch.ini`. O plugin enxuto (log + fila + menu L3+R3, sem
   áudio ainda) já compila e valida fora do console; ativação só
   com recuperação executável provada.
 - Regras v27. Quem já tem atualiza por dentro do app.
@@ -343,7 +343,7 @@ Sonda de teto em 2 MiB (1 MiB dava falso sem-teto).
   atualizador (baixar não instala), instalador com slots reais,
   só slot livre, backup distinto, pior caso dito e recusa sem
   recuperação executável fora do Xbox. Desinstalar pelo app.
-  Menu Back+LB, áudio da fila pré-decodificada, pop-up menor
+  Menu L3+R3, áudio da fila pré-decodificada, pop-up menor
   configurável (ficar/sumir e canto). Ainda não provado em
   console real.
 - Regras v27. Quem já tem atualiza por dentro do app; o arquivo do
@@ -407,7 +407,7 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   entra na fila do plugin e a faixa atual e a próxima são
   pré-decodificadas do arquivo local (MP3, FLAC, OGG, WAV, WMA,
   M4A e afins, qualquer taxa de amostragem, reamostrado para
-  48 kHz), igual ao streaming. Comandos do menu Back+LB
+  48 kHz), igual ao streaming. Comandos do menu L3+R3
   (pausar, próxima, anterior, volume) valem também no local.
   Deixe a música tocar um pouco dentro do app antes de sair,
   para dar tempo de preparar a atual e a próxima.
@@ -432,6 +432,21 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
 - Teste: atualizar pelo app; quem já tinha o plugin, atualizar o
   arquivo na tela do plugin e reiniciar (duas vezes se nada
   tocava); tocar 1 minuto no app, voltar pra dash, esperar 15 s.
+
+## Novidades 0.4.77
+
+- **Atalho do menu do plugin: L3+R3** (aperte os dois analógicos
+  juntos), no lugar do Back+LB. Na Series360 o Back abre o menu
+  da dash e LB/RB trocam de aba, então o atalho antigo sempre
+  colidia com a dash. Dentro do menu: A pausa, R3 próxima, L3
+  anterior, cima/baixo volume, B fecha — sem LB/RB.
+- **A música continua de onde estava** ao voltar pra dash/jogo:
+  o app grava a posição na fila e o plugin retoma dali, em vez
+  de recomeçar do início da faixa.
+- Quem já tem o plugin: atualize pelo app, depois
+  Configurações > Segundo plano (plugin) > **Atualizar o
+  arquivo do plugin**, reinicie uma vez, toque uma música, saia
+  pra dash no meio dela e aperte **L3+R3**.
 
 ## Novidades 0.4.76
 
