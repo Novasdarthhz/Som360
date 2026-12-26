@@ -362,3 +362,15 @@ Sonda de teto em 2 MiB (1 MiB dava falso sem-teto).
 - Regras v27. Quem já tem atualiza por dentro do app.
 
 Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu primeiro, sondas repetidas e nova tentativa no fim da fila). Regras v28.
+
+
+## Novidades 0.4.69
+
+- Capinha do tema na dash: procura Series360/Aurora também em
+  `apps\` e `Games\`, importa pelo Title ID `5853444B` além do
+  nome `Som360`, grava em todas as dashes encontradas e atualiza
+  os arquivos do pacote `artes/` com backup. Depois de aplicar,
+  fechar e reabrir a dash; na Aurora, Assets > Import. Se a
+  Series360 guardar a capa cinza antiga, escolher imagem própria
+  na página do Som360 apontando para `cover.png` na pasta do app.
+- Regras v28. Quem já tem atualiza por dentro do app.
