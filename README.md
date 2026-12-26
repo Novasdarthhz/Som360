@@ -364,7 +364,7 @@ Sonda de teto em 2 MiB (1 MiB dava falso sem-teto).
 Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu primeiro, sondas repetidas e nova tentativa no fim da fila). Regras v28.
 
 
-## Novidades 0.4.69
+## Novidades 0.4.70
 
 - Capinha do tema na dash: procura Series360/Aurora também em
   `apps\` e `Games\`, importa pelo Title ID `5853444B` além do
