@@ -302,3 +302,15 @@ limitar; sem promessa de imunidade. Quem toca limpo nunca
 chama o proxy.
 
 Sonda de teto em 2 MiB (1 MiB dava falso sem-teto).
+
+## Novidades 0.4.63
+
+- "Reconectando..." simples, sem códigos na tela; diagnóstico
+  completo só no log ao lado do app.
+- Configurações > Segundo plano (plugin) em modo inerte: mostra os
+  slots reais do `launch.ini` de quem usar e recusa instalar,
+  porque o arquivo do plugin não vem nesta versão. Nada é alterado
+  no `launch.ini`. O plugin enxuto (log + fila + menu Back+LB, sem
+  áudio ainda) já compila e valida fora do console; ativação só
+  com recuperação executável provada.
+- Regras v27. Quem já tem atualiza por dentro do app.
