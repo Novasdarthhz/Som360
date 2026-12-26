@@ -525,3 +525,44 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   (Pausar/Retomar, Próxima, Anterior, Volume +/-, Fechar), sem
   toast síncrono ao abrir — corrige o menu invisível e o
   travamento relatados na 0.4.79.
+
+## Novidades 0.4.81
+
+- **Regras v29**: a instância reserva `inv.nadeko.net` morreu
+  (HTTP 500) e saiu da lista; entram `yt.basedfemboy.de` e
+  `invi.susurrando.com`, provadas fora do console com HTTP 206
+  além de 2 MiB, atrás dos dois servidores que já funcionavam.
+  É a correção para música que não carrega / fica em
+  "Reconectando". Se continuar, mande o `som360.log` da mesma
+  pasta do app (não o `default.log`).
+- **Plugin v13**: na 0.4.80 o menu L3+R3 continuou sem aparecer
+  (só avisos) e o L3 de voltar congelou a tela. O diálogo agora
+  usa overlapped com evento (como a referência do xsdk), tenta
+  de novo por alguns segundos quando a UI do sistema está
+  aberta (retorno 5) em vez de desistir no aviso, reabre 800 ms
+  depois de cada comando e abandona em 60 s voltando aos botões
+  físicos. Quem já tem o plugin atualiza o arquivo em
+  Configurações > Segundo plano (plugin) e reinicia uma vez.
+  Se não aparecer, mande o `Som360Plugin.log` da raiz do
+  pendrive/HD.
+- Quem já tem atualiza por dentro do app; ZIP de instalação é
+  para a primeira vez e já traz o plugin na pasta. Nada é
+  ativado em console nenhum por nós; `launch.ini` intocado.
+
+## Novidades 0.4.82 — atalho novo: LB+RB
+
+- **O menu do plugin agora abre com LB+RB** (os dois ombros
+  juntos), não mais L3+R3: na Series360 o R3 esconde os jogos
+  e atrapalhava. Dentro do menu, **seta direita = próxima,
+  seta esquerda = anterior**, A pausa, cima/baixo volume,
+  B fecha.
+- **Dentro do Som360 (Configurações inclusive) o LB+RB também
+  abre**, com aviso na tela enquanto o diálogo abre; antes não
+  acontecia nada visível ali. O app também passou a gravar o
+  heartbeat mesmo sem música na fila, para o plugin saber que
+  ele está aberto.
+- Plugin v14, regras v29 (as mesmas da 0.4.81, publicada
+  minutos antes; esta substitui). Quem já tem o plugin
+  atualiza o arquivo em Configurações > Segundo plano (plugin)
+  e reinicia uma vez. Nada ativado em console nenhum por nós;
+  `launch.ini` intocado.
