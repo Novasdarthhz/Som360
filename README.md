@@ -567,37 +567,38 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   e reinicia uma vez. Nada ativado em console nenhum por nós;
   `launch.ini` intocado.
 
-## Novidades 0.4.83 — música na dash, menu sem diálogo
+## Novidades 0.4.84 — hotfix app + plugin v16 (sem menu desenhado ainda)
 
-- **Música que não carregava** (relato do degê na 0.4.82): o
-  caminho reserva (proxy) seguia redirect relativo errado e o
-  parser casava `Onion-Location` como `Location`, entrando em
-  loop; corrigido no console e no host. A reserva também tenta
-  sem bootstrap e durante a espera de recusa, começando pelo
-  host que já serviu. Regras v29 continuam valendo. Se
-  continuar, mande o `som360.log` da mesma pasta do app (não o
-  `default.log`).
-- **Música parando ao sair do app** (PIETRK pelo Guide+Y e
-  David na dash): sair do app é troca de título; o plugin v15
-  assume a fila na hora, sem esperar o heartbeat, re-registra
-  o áudio com retry curto enquanto a dash/jogo sobe (inclusive
-  se o registro falhar no meio da troca — antes era silêncio
-  até reiniciar) e só declara fim de faixa com o callback de
-  áudio vivo. Deixe a música tocar um pouco no app antes de
-  sair, para a fila preparar.
-- **Menu que ninguém abria / congelava**: o diálogo nativo do
-  sistema saiu do caminho do menu; volta o aviso na tela
-  (XNotify) + botões físicos, o caminho provado no console.
-  **LB+RB juntos** abre na dash, no jogo e dentro do Som360;
-  dentro do menu A pausa, seta direita próxima, esquerda
-  anterior, cima/baixo volume, B fecha. **Home 2x** em ~700 ms
-  também alterna o menu se o bit Guide chegar ao plugin (o log
-  registra `guide_visto`); Home 1x cede ao sistema e o LB+RB
-  continua principal/reserva. Sem item nosso dentro da Guide
-  (exigiria hook no HUD).
-- Plugin v15, regras v29. Quem já tem o plugin atualiza o
-  arquivo em Configurações > Segundo plano (plugin) e reinicia
-  uma vez; depois toque, saia pra dash (a música continua) e
-  aperte LB+RB. Se algo falhar, mande o `Som360Plugin.log` da
-  raiz do pendrive/HD. Nada ativado em console nenhum por nós;
-  `launch.ini` intocado.
+- **Home não alterna mais**: o Home 2x da 0.4.83 brigava com o
+  overlay do sistema; **LB+RB juntos** é o único atalho do
+  menu (aviso na tela + botões físicos: A pausa, seta direita
+  próxima, esquerda anterior, cima/baixo volume, B fecha).
+  Home só marca `guide_visto`, suprime os botões e fecha o
+  menu em silêncio. Com a UI do sistema ativa
+  (`XamIsUIActive`, se resolver), sem XNotify nem comando e
+  bordas resetadas.
+- **Avisos**: fila com coalesce e defer (≥750 ms de UI
+  inativa e ≥1 s entre avisos), log antes/depois com retorno
+  e elapsed ms.
+- **Áudio**: troca de título só agenda; re-registra só com
+  callback parado ≥2 s, backoff 2/4/8 s, teto de 5 por
+  episódio (watchdog não infinito); sem driver, só com faixa
+  tocável, app fechado e não pausado.
+- **App**: posição fora do resumo da fila (heartbeat de 3 s,
+  log só em mudança real; linha `posicao` continua no
+  arquivo), `pronta[]` uma vez, validação do `.s360a`
+  memoizada por id/mtime/tamanho, `pre_pedir` sem recriar
+  thread para a mesma janela em <10 s (recheck da atual a
+  partir de 2 s) e pré-decodificação com duty-cycle (atual/
+  próxima sem pausa, demais pausa com teto de 2 s).
+- **Plugin**: fila rasgada não derruba a pasta achada, busca
+  de pastas round-robin com backoff, log/flag do input
+  corrigidos e sonda VdSwap somente leitura (kernel + 4
+  palavras em `0x800C8B90`, uma vez, sem patch) para o menu
+  desenhado de uma próxima etapa.
+- Plugin v16, regras v29. Quem já tem o plugin atualiza o
+  arquivo em Configurações > Segundo plano (plugin) e
+  reinicia uma vez; depois toque, saia pra dash (a música
+  continua) e aperte LB+RB. Se algo falhar, mande o
+  `Som360Plugin.log` da raiz do pendrive/HD. Nada ativado em
+  console nenhum por nós; `launch.ini` intocado.
