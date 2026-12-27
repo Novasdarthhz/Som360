@@ -12,13 +12,16 @@ Feito para todo mundo usar, em qualquer dash.
 ## O que já funciona
 
 - **Controle pelo celular** (Configurações > Controle pelo
-  celular): o app aberto serve um site local no Xbox e mostra
-  um QR com código da sessão. No mesmo Wi-Fi/rede, o celular
-  busca música, toca resultado, adiciona à fila, escolhe da
-  fila e controla pausa, anterior/próxima, −10/+30, volume,
-  repetir e aleatório — **sem plugin, sem menu residente e sem
-  instalar app no celular**. Fechou o Som360, o site acaba;
-  durante um jogo ele não controla.
+  celular): o Xbox serve um site local e mostra um QR. No
+  mesmo Wi-Fi/rede, o celular busca música, toca resultado,
+  adiciona à fila, escolhe da fila e controla pausa,
+  anterior/próxima, −10/+30, volume da música, repetir e
+  aleatório no app aberto. Salve o **atalho na tela inicial**
+  (Android e iPhone, sem instalar app): com o plugin, o mesmo
+  atalho continua **fora do app, na dash e no jogo**, com a
+  fila já preparada e o **volume da música separado do jogo**.
+  Sem menu residente e sem LB+RB; no Xbox só a notificação com
+  o nome da música.
 
 - **Play direto na forma provada primeiro**, sem bootstrap nem
   extras antes; conta Google comum obrigatória validada na
