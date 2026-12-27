@@ -941,6 +941,14 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   arquivo do plugin**, reinicie uma vez, LB+RB na dash/jogo.
 - Regras v29 mantidas.
 
+## Novidades 0.4.101 — plugin v32 (app mais leve)
+
+App mais leve (ícones do trilho, miniaturas, IO da fila,
+repetição do D-pad) e Segundo plano reconhecendo launch.ini
+também na pasta DashLaunch, nossa linha com comentário `;` e
+download do arquivo do plugin ao abrir a tela. Plugin v32 e
+regras v29 iguais. Ainda não provado em console real.
+
 ## Novidades 0.4.100 — plugin v32 (sem congelar na dash)
 
 - Relatos: David (Series360 com GodStix encadeado) com a tela
