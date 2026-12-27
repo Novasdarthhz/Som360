@@ -876,3 +876,25 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
 - Quem já tem o plugin: atualize pelo app, **Atualizar o
   arquivo do plugin**, reinicie uma vez, **LB+RB**.
 - Regras v29 mantidas.
+
+## Novidades 0.4.96 — plugin v28 (captura sempre, B fecha)
+
+- Menu aberto captura todos os usuários: botão não vaza para
+  dash/jogo (A pausa, **B fecha**, setas faixa/volume); ao
+  fechar e soltar, os controles voltam. Combo LB+RB já sai
+  zerado no poll do título (não troca de aba ao abrir).
+  Lease renovado enquanto aberto, drenagem até neutro,
+  combo sem dono não abre em modo captura e trampolim do
+  caminho livre expande `bl` de prólogo. Sem captura:
+  L3 pausa, LT/RT faixa, B fecha.
+- Limites honestos: Guide recebe os botões (menu fecha),
+  dash oficial NXE fora da faixa de título e
+  `GetKeystroke` ainda não interceptado (sonda somente
+  leitura incluída).
+- Mesmo **AVISO DE RECUPERAÇÃO: teste só com pendrive de
+  resgate testado**; se falhar, mande
+  `som360-plugin-sonda.txt` + `Som360Plugin.log`.
+- Quem já tem o plugin: atualize pelo app, **Atualizar o
+  arquivo do plugin**, reinicie uma vez, **LB+RB**, **B**
+  fecha e confira que a dash/jogo não mexeu.
+- Regras v29 mantidas.
