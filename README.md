@@ -941,6 +941,22 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   arquivo do plugin**, reinicie uma vez, LB+RB na dash/jogo.
 - Regras v29 mantidas.
 
+## Novidades 0.4.106 — plugin v36 (fail-safe da captura)
+
+Relato na 0.4.105: boot ok, menu desenhado não apareceu e a
+dash congelou depois do **LB+RB**. A captura ativa zerava os
+botões de todos os controles com o prazo renovado para
+sempre; se o menu desenhado não está visível, a dash parece
+congelada. Agora a captura ativa tem prazo de vida útil:
+sem comando do menu há 20 s ou sem desenho avançando há
+2 s, o menu fecha sozinho, os controles voltam para a
+dash/jogo e sai um aviso. Menu desenhado e botões iguais:
+**LB+RB** abre/fecha, **seta cima = volume +**, **seta
+baixo = volume −**, A pausa, esquerda/direita trocam de
+faixa, **B fecha e os controles voltam**. Comando recente
+renova o prazo. Regras v29 mantidas; teste só com pendrive
+de resgate testado, ainda não provado em console real.
+
 ## Novidades 0.4.105 — plugin v35 (transição contida)
 
 Correção dos relatos de tela preta ao trocar de música e
