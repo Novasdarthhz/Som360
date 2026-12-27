@@ -941,6 +941,21 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   arquivo do plugin**, reinicie uma vez, LB+RB na dash/jogo.
 - Regras v29 mantidas.
 
+## Novidades 0.4.103 — plugin v33 (rollback do desenho)
+
+Relatos na v32: menu desenhado não aparece, chuvisco/
+estática congelada ao voltar para a dash com música e jogo
+em tela preta. Plugin v33 não instala hook nenhum de
+desenho/captura (GodStix intocado); menu/pop-up voltam para
+a notificação (LB+RB, L3 pausa, LT/RT faixa, L3+LT/RT
+volume, B fecha) e a música em segundo plano continua
+igual. Menu desenhado desligado de propósito até redesenho
+provado fora do console. Quem já tem: atualize pelo app,
+**Atualizar o arquivo do plugin**, reinicie uma vez (hooks
+da v32 só saem no reboot), toque, volte para a dash e abra
+um jogo. Regras v29 mantidas. Ainda não provado em console
+real; teste só com pendrive de resgate testado.
+
 ## Novidades 0.4.102 — plugin v32 (threads separadas)
 
 Feeder/decodificador/download/miniaturas/pré-decodificação
