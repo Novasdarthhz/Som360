@@ -11,6 +11,15 @@ Feito para todo mundo usar, em qualquer dash.
 
 ## O que já funciona
 
+- **Controle pelo celular** (Configurações > Controle pelo
+  celular): o app aberto serve um site local no Xbox e mostra
+  um QR com código da sessão. No mesmo Wi-Fi/rede, o celular
+  busca música, toca resultado, adiciona à fila, escolhe da
+  fila e controla pausa, anterior/próxima, −10/+30, volume,
+  repetir e aleatório — **sem plugin, sem menu residente e sem
+  instalar app no celular**. Fechou o Som360, o site acaba;
+  durante um jogo ele não controla.
+
 - **Play direto na forma provada primeiro**, sem bootstrap nem
   extras antes; conta Google comum obrigatória validada na
   abertura (cache completo toca sem conta).
@@ -940,6 +949,23 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
 - Quem já tem o plugin: atualize pelo app, **Atualizar o
   arquivo do plugin**, reinicie uma vez, LB+RB na dash/jogo.
 - Regras v29 mantidas.
+
+## Novidades 0.4.109 — controle pelo celular, sem plugin
+
+David removeu o plugin que travava a dash e pediu o controle
+pelo celular. Configurações > **Controle pelo celular** liga um
+site local servido pelo app aberto e mostra QR com token
+aleatório da sessão (nunca vai para o log). No mesmo Wi-Fi/rede,
+a página busca música, toca resultado, adiciona à fila, escolhe
+da fila e controla pausa, anterior/próxima, −10/+30, volume,
+repetir e aleatório. Uma conexão por vez, timeouts curtos,
+pedido com teto e POST com cabeçalho próprio; comandos executam
+na thread principal. Sem menu residente e sem mexer no
+`launch.ini`: fechou o app, o site acaba. Plugin v37 e regras
+v29 ficam iguais para quem já usa; quem removeu não precisa
+reinstalar para usar o controle. Ainda não provado em console
+real: atualizar pelo app, abrir Configurações > Controle pelo
+celular, ler o QR no mesmo Wi-Fi e testar buscar/tocar/pausar.
 
 ## Novidades 0.4.108 — menu removido, boot inerte (plugin v37)
 
