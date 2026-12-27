@@ -1155,3 +1155,27 @@ reinicie uma vez, toque no app e espere — a notificação não
 pode aparecer dentro do app nem a tela congelar. Regras v29
 mantidas. Ainda não provado em console real; teste só com
 pendrive de resgate testado.
+
+## Novidades 0.4.112 — plugin v40 (atalho fora do app responde)
+
+Inclui a 0.4.111 (notificação nunca dentro do app: limiar
+de app vivo 15 s, aviso descartado com app aberto,
+heartbeat da fila por thread independente) e corrige o
+atalho do controle pelo celular fora do app: fila
+vazia/nada tocando na dash, "Sem resposta do Xbox" e
+pausar/próxima/volume sem resposta. Causa no código: o
+plugin zerava o token do handoff após guardar o hash e a
+releitura da config comparava o texto, então a config
+"mudava" a cada 2 s, fechava o site e o bind só voltava
+após 5 s. Agora compara o hash; o site serve mesmo sem
+sessão/nada tocando (mostra fila preparada/atual e toca
+pelo atalho; áudio sozinho no boot continua barrado),
+ponteiro com fila vazia não rouba pasta com faixas, busca
+prefere fila com faixas, handoff de outra cópia vale como
+reserva, estado JSON honesto, comando rearma o áudio e o
+motivo de não servir vai para log/sonda. Quem já tem:
+atualize pelo app, **Atualizar o arquivo do plugin**,
+reinicie uma vez, toque no app, saia para a dash/jogo e
+abra o atalho: fila aparece e pausar/próxima/volume
+respondem. Regras v29 mantidas. Ainda não provado em
+console real; teste só com pendrive de resgate testado.
