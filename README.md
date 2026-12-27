@@ -1218,3 +1218,15 @@ troca de página. Sem menu/LB+RB/hook. Quem já tem:
 atualize pelo app, **Atualizar o arquivo do plugin**,
 reinicie uma vez. Regras v29 mantidas. Ainda não provado
 em console real; teste só com pendrive de resgate testado.
+
+## Novidades 0.4.115 — plugin v43 (site preto, saída com teto)
+
+Relatos: site do controle preto sem carregar e
+congelamento ao colocar música e sair do app. As páginas
+só recarregam depois de confirmar o novo dono do site; na
+saída limpa o plugin serve o site já, sem esperar o
+heartbeat vencer; a saída do app tem teto de ~4 s com
+flush/join fora da UI. Sem menu/LB+RB/hook. Quem já tem:
+atualize pelo app, **Atualizar o arquivo do plugin**,
+reinicie uma vez. Regras v29 mantidas. Ainda não provado
+em console real; teste só com pendrive de resgate testado.
