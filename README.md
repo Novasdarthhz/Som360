@@ -1230,3 +1230,23 @@ flush/join fora da UI. Sem menu/LB+RB/hook. Quem já tem:
 atualize pelo app, **Atualizar o arquivo do plugin**,
 reinicie uma vez. Regras v29 mantidas. Ainda não provado
 em console real; teste só com pendrive de resgate testado.
+
+## Novidades 0.4.116 — plugin v44 (congelamento jogando)
+
+Relato do David: jogando na versão anterior, após umas
+3 músicas congelou jogo e música. Correções no plugin:
+anel de áudio com geração e clamp de ocupação (callback
+em voo da faixa anterior não desfaz o reset da troca nem
+vira espaço livre gigante que martela o disco),
+re-registro de áudio só depois que o callback em voo
+drena (sem drenar, mantém o cliente), slot atômico,
+submit só no mesmo driver, volume sem divisão por
+amostra, feeder em rajadas de 4 KiB e menos churn
+periódico em jogo (fila 10 s em segundo plano, config
+10 s, estado 120 s, log 300 s, site poll 3 s; troca de
+título força a leitura). Sem menu/LB+RB/hook. Quem já
+tem: atualize pelo app, **Atualizar o arquivo do
+plugin**, reinicie uma vez, só com pendrive de resgate
+testado; toque música, entre num jogo e passe de
+3 músicas. Regras v29 mantidas. Ainda não provado em
+console real.
