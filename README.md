@@ -813,3 +813,12 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   reinicie uma vez, toque uma música, saia pra dash/jogo e aperte
   **LB+RB**.
 - Regras v29 mantidas.
+
+## Novidades 0.4.93 — plugin v25 (mínimos da auditoria)
+
+- Relê as palavras imediatamente antes de cada flip/patch, prazo
+  também na drenagem da captura (fail-open), painel limitado ao
+  raster (720×480 nunca publicava), latch sem resetar o desenho em
+  andamento, log com pacotes por segmento e desenho só com endian 0
+  até provar o outro. Mesmo aviso da 0.4.92: **teste só com
+  pendrive de resgate testado**, ainda não provado em console real.
