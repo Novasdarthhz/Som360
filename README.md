@@ -941,6 +941,19 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   arquivo do plugin**, reinicie uma vez, LB+RB na dash/jogo.
 - Regras v29 mantidas.
 
+## Novidades 0.4.107 — correção do decoder (plugin v36)
+
+Correção enviada pelo David no código-fonte e revisada antes
+de integrar: quando o FFmpeg pede para drenar quadros antes
+de aceitar um pacote de áudio (`EAGAIN`), o app agora mantém
+o pacote, drena e reenvia o mesmo pacote, em vez de descartar
+esse pedaço da música. O flush do fim da faixa segue a mesma
+regra. Plugin v36 e regras v29 inalterados; quem já atualizou
+o arquivo do plugin na 0.4.106 não precisa atualizar de novo
+nem reiniciar por esta versão. Ainda não provado em console
+real: toque uma música inteira e, se der, uma local de outro
+formato (MP3/FLAC/Opus/WMA).
+
 ## Novidades 0.4.106 — plugin v36 (fail-safe da captura)
 
 Relato na 0.4.105: boot ok, menu desenhado não apareceu e a
