@@ -858,3 +858,21 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   arquivo do plugin**, reinicie uma vez, toque, saia pra
   dash/jogo e aperte **LB+RB**.
 - Regras v29 mantidas.
+
+## Novidades 0.4.95 — plugin v27 (pop-up só tocando)
+
+- Relato do degê: o pop-up aparecia com a última música ao
+  iniciar o console, antes de abrir o app, sem nada tocando
+  (fila/estado velhos no boot). Agora pop-up desenhado e
+  notificação de faixa só com reprodução ativa confirmada
+  nesta sessão: app vivo tocando (heartbeat mudando) ou
+  plugin com áudio tocando de verdade (faixa aberta = atual
+  + callback recente). Ao iniciar sem tocar, nenhum pop-up;
+  o modo temporário ganha a janela de 5 s ao começar a tocar
+  ou trocar de faixa tocando. Resto igual à 0.4.94.
+- Mesmo **AVISO DE RECUPERAÇÃO: teste só com pendrive de
+  resgate testado**; se falhar, mande
+  `som360-plugin-sonda.txt` + `Som360Plugin.log`.
+- Quem já tem o plugin: atualize pelo app, **Atualizar o
+  arquivo do plugin**, reinicie uma vez, **LB+RB**.
+- Regras v29 mantidas.
