@@ -822,3 +822,39 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   andamento, log com pacotes por segmento e desenho só com endian 0
   até provar o outro. Mesmo aviso da 0.4.92: **teste só com
   pendrive de resgate testado**, ainda não provado em console real.
+
+## Novidades 0.4.94 — plugin v26 (menu/pop-up opacos + botões verdadeiros)
+
+- Relato do Jaum na 0.4.93: menu desenhado transparente e
+  nenhum botão funcionava. Causa provável: a captura não
+  instalou no caminho livre (allowlist do XInput) e o rodapé
+  fixo prometia A/B/setas, ignorados sem captura para não
+  vazar para a dash/jogo. Agora o rodapé diz os botões que
+  valem de verdade: com captura "A pausar · B fechar · setas
+  faixa/volume · LB+RB fechar"; sem captura "L3 pausar · LT
+  anterior · RT próxima · L3+LT/RT volume · LB+RB fechar".
+  Log da decisão com `indice_problema`/`destino_detour` e
+  heartbeat com `captura_instalada`/`dono`.
+- Menu opaco no tema, layout da prévia: 480×224, capa
+  quadrada com equalizador, título grande, artista • álbum,
+  progresso com tempos, controles circulares sólidos, volume
+  em barra. Fundo denso (dither Bayer 6/16) + borda/capa/
+  controles sólidos, ~53,8–55,4 mil pacotes/quadro (teto
+  60.000, ~5,9–8,3 ms só com o menu aberto; pode baixar o
+  FPS e volta ao fechar). Não é 100% sólido como a prévia
+  (107.520 pacotes): limite honesto do MEM_WRITE por pixel.
+- Pop-up sólido 288×60 na cor do painel do tema (relato do
+  degê: transparente ilegível), 17.052 pacotes/quadro (teto
+  18.000, ~1,9–2,6 ms enquanto visível; "fica na tela" custa
+  FPS contínuo no jogo).
+- Sonda somente leitura da aba Mídia/Guide incluída (etapa
+  segura 1: só registra; nenhum item novo na aba Mídia).
+- **AVISO DE RECUPERAÇÃO: teste só com pendrive de resgate
+  testado.** Se crashar, volte pelo resgate e mande o
+  `som360-plugin-sonda.txt` e o `Som360Plugin.log`. Ainda não
+  provado em console real.
+- Quem já tem o plugin: atualize pelo app, depois
+  Configurações > Segundo plano (plugin) > **Atualizar o
+  arquivo do plugin**, reinicie uma vez, toque, saia pra
+  dash/jogo e aperte **LB+RB**.
+- Regras v29 mantidas.
