@@ -1283,3 +1283,21 @@ fotografar. Plugin v45 byte a byte igual ao da 0.4.117 (sem
 atualizar arquivo do plugin nem reiniciar por esta versão);
 GodStix/`launch.ini` intocados, regras v29 mantidas. Ainda
 não provado em console real.
+
+## Novidades 0.4.119 — só app (plugin v45 igual): 855 branch exato numa foto
+
+A foto da sonda Guide vez 2 na 0.4.118 mostrou
+421/714/745/855 todos **branch**, decisão de não instalar
+(branch no 855), hud presente, 44/44, essenciais 4/4 e
+estabilidade igual. Decisão: **não instalar hook/item do
+branch 855 sem ver os dados exatos** — nesta versão não há
+item nem hook novo e o menu continua removido. O app só lê
+o `som360-plugin-sonda.txt` que o plugin v45 já gravou e,
+em Configurações > Segundo plano (plugin) > linha
+Guide/Mídia (A), mostra numa foto o endereço, as 8
+palavras, `branch_nas_4` e `branch_destino` do 855, e
+`branch_nas_4`/destino de 421/714/745, dentro das 12
+linhas da tela. Plugin v45 byte a byte igual ao da
+0.4.118 (sem atualizar arquivo do plugin nem reiniciar
+por esta versão); GodStix/`launch.ini` intocados, regras
+v29 mantidas. Ainda não provado em console real.
