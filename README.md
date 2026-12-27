@@ -1301,3 +1301,22 @@ linhas da tela. Plugin v45 byte a byte igual ao da
 0.4.118 (sem atualizar arquivo do plugin nem reiniciar
 por esta versão); GodStix/`launch.ini` intocados, regras
 v29 mantidas. Ainda não provado em console real.
+
+## Novidades 0.4.120 — só app (plugin v45 igual): Guide branco
+
+Relato do degê (2026-12-27): Painel Xbox (Guide) branco por
+cima do Som360 tocando, congelado. Causa provável no código:
+timeout ao apresentar quadro encerrava o app, e a saída com
+teto podia encerrar/relançar com a Guide aberta — o xsdk
+provou no console que encerrar o título com a Guide aberta
+trava o painel. Agora apresentar quadro nunca é fatal (espera
+e tenta de novo, logando status e Guide aberta/fechada); com
+a Guide aberta o app só apresenta a tela atual, sem input,
+IO, capa/miniatura ou comando do celular na UI; e a saída só
+encerra/relança depois que ela fechar, com o teto de 4 s
+contando do fechamento. Plugin v45 byte a byte igual (sem
+atualizar arquivo do plugin nem reiniciar por esta versão);
+GodStix/`launch.ini` intocados, regras v29 mantidas. Teste:
+tocar uma música, abrir o Guide/Home por cima do app,
+esperar, fechar com B/Home e confirmar que o painel desenha
+e o app continua. Ainda não provado em console real.
