@@ -941,6 +941,40 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   arquivo do plugin**, reinicie uma vez, LB+RB na dash/jogo.
 - Regras v29 mantidas.
 
+## Novidades 0.4.105 — plugin v35 (transição contida)
+
+Correção dos relatos de tela preta ao trocar de música e
+fechar o app para a dash, travamento ao ouvir música e dash
+congelada ao ligar (causa provável, hipótese ainda não
+provada em console real: plugin ativo na transição e app
+travando na saída/troca). Plugin **inerte** com o app
+aberto, troca de título pendente ou quarentena — hook não
+lê/publica front, não zera botões, não desenha; anterior
+(ex.: GodStix) chamado primeiro, intocado. Flips só com a
+**dash estável**, quarentena de boot de **10 s** e de troca
+de título de **5 s**, sem XNotify, sem re-registro de áudio
+e sem menu/captura nela; menu não abre dentro do app. Fora
+disso o menu desenhado continua: **LB+RB**, captura após
+desenhar, **seta cima/baixo = volume**, L3 pausa, LT/RT
+faixa, **B fecha e os controles voltam**. App: trocar de
+faixa sem esperar o download anterior na tela; fechar com
+flush de **~3 s** no máximo, sem pré-decodificar na tela,
+feeder e cliente de áudio fechados antes de voltar para a
+dash. Quem está em versão antiga (ex.: 0.4.100) atualiza
+pelo app para a 0.4.105 antes de concluir que continua
+travando; se travar nela, mande `som360.log` e diga onde
+trava (abrir, tocar, trocar ou sair). **Se congelar ao
+ligar:** desligue, troque para o pendrive de resgate
+testado e ligue de novo (dash volta, jogos/app no HD
+intactos); atualize só depois. Teste: atualize pelo app,
+**Atualizar o arquivo do plugin**, reinicie uma vez, espere
+a dash estabilizar, toque, troque de música, feche para a
+dash, LB+RB, setas de volume, B fecha. Se repetir, mande
+`som360-plugin-sonda.txt`, `Som360Plugin.log` e
+`som360.log`, e se a música continuou. Regras v29 mantidas.
+Ainda não provado em console real; teste só com pendrive de
+resgate testado.
+
 ## Novidades 0.4.104 — plugin v34 (menu desenhado testável)
 
 Depois do rollback seguro da v33, o menu desenhado volta
