@@ -769,3 +769,19 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
 - Plugin v22, regras v29. Quem ja tem o plugin atualiza o
   arquivo dele em Configuracoes > Segundo plano e
   reinicia uma vez. Ainda nao provado em console real.
+
+## Novidades 0.4.91 — plugin v23 (rollback de segurança)
+
+- Testador relatou na 0.4.90/v22 só a mensagem, sem menu
+  desenhado, e o plugin crashando o Xbox. Sem log/sonda
+  dele, a causa não está provada.
+- Menu desenhado/captura encadeados da v22 **desligados**:
+  nenhum hook novo é instalado. Menu volta à notificação
+  (LB+RB abre/fecha, L3 pausa, LT/RT faixa, L3+LT/RT
+  volume), como na 0.4.89.
+- Correção do loop Reconectando a 0,00% da 0.4.90 mantida.
+- Plugin v23, regras v29. Quem já tem o plugin atualiza o
+  arquivo dele em Configurações > Segundo plano e reinicia
+  uma vez. Rollback ainda não confirmado no console do
+  testador; se crashar de novo, mandar
+  `som360-plugin-sonda.txt` + `Som360Plugin.log`.
