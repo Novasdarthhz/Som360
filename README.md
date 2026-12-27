@@ -898,3 +898,24 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   arquivo do plugin**, reinicie uma vez, **LB+RB**, **B**
   fecha e confira que a dash/jogo não mexeu.
 - Regras v29 mantidas.
+
+## Novidades 0.4.97 — plugin v29 (música continua ao sair)
+
+- Relato do degê: a música baixou toda, ele saiu do app e
+  parou; e ao ligar tocava sozinha a última. Agora a atual
+  entra no preparo mesmo sem a fila da rádio, cache com todos
+  os bytes conta completo e sair pelo app
+  (Desligar/Reiniciar) prepara a atual e grava a fila antes
+  de fechar, para continuar na dash de onde estava.
+- Plugin: áudio só com sessão ativa nesta ligação (app
+  aberto ou comando de tocar do menu); ao ligar, sem abrir o
+  app, não toca sozinho. Episódio de áudio esgotado re-arma
+  após 60 s devendo tocar.
+- Mesmo **AVISO DE RECUPERAÇÃO: teste só com pendrive de
+  resgate testado**; se não continuar, mande
+  `som360-plugin-sonda.txt`, `Som360Plugin.log` e
+  `som360.log` da pasta do app.
+- Quem já tem o plugin: atualize pelo app, **Atualizar o
+  arquivo do plugin**, reinicie uma vez, toque, deixe baixar
+  toda e saia pra dash: tem que continuar.
+- Regras v29 mantidas.
