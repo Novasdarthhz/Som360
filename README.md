@@ -941,6 +941,21 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   arquivo do plugin**, reinicie uma vez, LB+RB na dash/jogo.
 - Regras v29 mantidas.
 
+## Novidades 0.4.108 — menu removido, boot inerte (plugin v37)
+
+Menu removido por decisão após tela preta ao reabrir, menu
+que nunca apareceu/congelou a dash e congelamento no
+avatar: plugin v37 não instala hooks de desenho/captura,
+não lê botões (LB+RB não abre nada), menu sempre 0 e só
+notificação com o nome da música. Controle pelo celular
+em etapa seguinte, não nesta versão. Boot inerte até prova
+(troca de título ou heartbeat do app), sem fallback por
+tempo. App com saída contida unificada ao
+atualizar/reiniciar, fsync no atualizador, confirmação de
+abertura após ~10 s de quadros e splash de carregamento.
+Regras v29 intactas. Não provado em console real; teste só
+com pendrive de resgate testado.
+
 ## Novidades 0.4.107 — correção do decoder (plugin v36)
 
 Correção enviada pelo David no código-fonte e revisada antes
