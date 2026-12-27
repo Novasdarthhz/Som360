@@ -940,3 +940,32 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
 - Quem já tem o plugin: atualize pelo app, **Atualizar o
   arquivo do plugin**, reinicie uma vez, LB+RB na dash/jogo.
 - Regras v29 mantidas.
+
+## Novidades 0.4.100 — plugin v32 (sem congelar na dash)
+
+- Relatos: David (Series360 com GodStix encadeado) com a tela
+  congelando ao abrir o menu; Jaum crashando na dash.
+- Causas prováveis: captura ligando ao abrir, antes de provar
+  desenho (desenho pulando todo quadro = dash em neutro total
+  com lease renovado, parecendo congelada), e desenho com
+  rate por slot/front (até ~250-380/s de 53-55 mil pacotes
+  MEM_WRITE) numa fila rasa de dash a 60 Hz.
+- Correções: captura só depois do 1º quadro de menu desenhado
+  nesta abertura (sem desenho em ~500 ms = fallback
+  notificação, botões L3/LT/RT/B valendo, controles livres,
+  motivo dominante no log); rate global ≥16,7 ms entre
+  desenhos; bloco do anel já carregado (pacotes não-NOP do
+  GodStix) pula o quadro; swaps lentos sustentados desligam
+  o desenhado nesta época de título (rearma na troca de
+  título); watchdog fecha captura + latch se o VdSwap parar
+  ~1,5 s com captura ativa; worker leve (flush só dos bytes
+  usados, posição do snapshot a cada 5 s).
+- Segurança igual: caminho livre recusado (menu por
+  notificação, sem crash), desenhado só no detour exato.
+  **Teste só com pendrive de resgate testado**; ainda não
+  provado em console real.
+- Quem já tem o plugin: atualize pelo app, **Atualizar o
+  arquivo do plugin**, reinicie uma vez, toque, LB+RB na
+  dash (não pode congelar; sem desenho, controles voltam e
+  a notificação aparece), igual no jogo, B fecha.
+- Regras v29 mantidas.
