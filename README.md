@@ -1179,3 +1179,25 @@ reinicie uma vez, toque no app, saia para a dash/jogo e
 abra o atalho: fila aparece e pausar/próxima/volume
 respondem. Regras v29 mantidas. Ainda não provado em
 console real; teste só com pendrive de resgate testado.
+
+## Novidades 0.4.113 — plugin v41 (notificação sem atraso)
+
+Relato: notificação atrasada e música parando e
+recomeçando ao trocar de título. Causa no código: a
+quarentena pós-troca de 5 s (v34/v35, feita para o menu
+desenhado/captura removidos na v37) bloqueava
+faixa/alimentar, episódio de áudio, XNotify e o site do
+controle; o anel guarda ~1,37 s, então a música parava
+~3,6 s e recomeçava e a notificação só saía após 5 s +
+UI inativa. Quarentena pós-troca 5 s → 1 s (anel cobre;
+callback morto segue exigindo parado ≥2 s; aviso segue
+exigindo UI inativa ≥750 ms; prova de boot mantém 5 s) e
+posição de abertura pura host-testada (reassumir retoma
+na posição da fila, troca abre do zero). Inclui a 0.4.112
+(atalho fora do app) e a 0.4.111 (notificação nunca
+dentro do app). Quem já tem: atualize pelo app,
+**Atualizar o arquivo do plugin**, reinicie uma vez,
+toque uma música, saia para a dash e entre num jogo: sem
+parar/recomeçar e notificação em ~2 s. Regras v29
+mantidas. Ainda não provado em console real; teste só
+com pendrive de resgate testado.
