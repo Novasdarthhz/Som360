@@ -1201,3 +1201,20 @@ toque uma música, saia para a dash e entre num jogo: sem
 parar/recomeçar e notificação em ~2 s. Regras v29
 mantidas. Ainda não provado em console real; teste só
 com pendrive de resgate testado.
+
+## Novidades 0.4.114 — plugin v42 (site, fila preparada, despausar)
+
+Relatos do David e do degê: site "Reconectando" com
+`undefined%`, fila seguinte toda "não preparada",
+despausar demorando e notificando de novo, música
+travando ao sair e busca sumindo ao escolher música.
+A página agora troca sozinha entre app e plugin no mesmo
+link; o app pré-baixa as próximas 4 faixas depois que a
+atual baixa inteira e prepara para fora do app
+(progressivo com o app aberto); despausar aplica na hora
+sem notificação repetida; ao sair o plugin abre/preenche
+o anel já na transição; a busca é restaurada após a
+troca de página. Sem menu/LB+RB/hook. Quem já tem:
+atualize pelo app, **Atualizar o arquivo do plugin**,
+reinicie uma vez. Regras v29 mantidas. Ainda não provado
+em console real; teste só com pendrive de resgate testado.
