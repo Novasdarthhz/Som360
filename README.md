@@ -1320,3 +1320,21 @@ GodStix/`launch.ini` intocados, regras v29 mantidas. Teste:
 tocar uma música, abrir o Guide/Home por cima do app,
 esperar, fechar com B/Home e confirmar que o painel desenha
 e o app continua. Ainda não provado em console real.
+
+## Novidades 0.4.121 — observador Guide (plugin v46)
+
+A foto da sonda vez 2 provou a entrada 855 do sistema como
+wrapper normal de 16 bytes, sem detour. O plugin v46, só
+depois da sonda vez 2 estável neste boot, com a Guide
+fechada, sem troca de título e com o app fechado, registra
+somente leitura as criações de cena do sistema (chamador e
+argumentos crus) para identificar a cena da Guide — etapa
+seguinte rumo à linha Som360 na aba Mídia. **Sem item novo
+na Mídia, sem menu/LB+RB**, GodStix/`launch.ini` intocados;
+qualquer divergência do esperado recusa sem escrever.
+Atualize pelo app, atualize o arquivo do plugin em
+Configurações > Segundo plano e reinicie uma vez, só com
+pendrive de resgate testado. Teste: sair para a dash,
+esperar 15 s sem abrir a Guide, abrir/fechar a Guide 3× na
+dash e num jogo, voltar ao Segundo plano > linha Guide obs
+(A) e fotografar. Ainda não provado em console real.
