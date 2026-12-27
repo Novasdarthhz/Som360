@@ -1250,3 +1250,20 @@ plugin**, reinicie uma vez, só com pendrive de resgate
 testado; toque música, entre num jogo e passe de
 3 músicas. Regras v29 mantidas. Ainda não provado em
 console real.
+
+## Novidades 0.4.117 — plugin v45 (site em jogo sem acúmulo)
+
+Segunda parte da correção do congelamento jogando: com
+o site do celular aberto, cada poll era uma conexão nova
+e o plugin fechava primeiro, acumulando sockets em
+TIME_WAIT no pool do Xbox. Agora o plugin espera o
+celular fechar após a resposta (teto de 1,5 s), as
+páginas têm trava de fetch em andamento, o passo do
+controle para sem progresso (sem select em churn), log
+de falha no máximo 1 a cada 30 s, bind com backoff e
+reserva de config a cada 60 s. Inclui a 0.4.116. Quem
+já tem: atualize pelo app, **Atualizar o arquivo do
+plugin**, reinicie uma vez, só com pendrive de resgate
+testado; passe de 3 músicas jogando, se der com o site
+aberto. Regras v29 mantidas. Ainda não provado em
+console real.
