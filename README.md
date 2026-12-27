@@ -919,3 +919,30 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   arquivo do plugin**, reinicie uma vez, toque, deixe baixar
   toda e saia pra dash: tem que continuar.
 - Regras v29 mantidas.
+
+## Novidades 0.4.98 — plugin v30 (freeze do menu: Jaum/degê)
+
+- Relatos: Jaum com menu crashando na Series360 (Aurora ok)
+  e degê congelando direto. Correção **fail-closed**:
+  prioridade é não crashar; sem prova de segurança, o menu
+  volta para a notificação em vez de desenhar.
+- **Caminho livre recusado:** sem detour exato já presente,
+  o menu desenhado não instala nesta versão (patch de
+  entrada de 4 palavras não atômico, sem quiesce provado).
+  Menu por notificação, LB+RB, L3/LT/RT, B fecha.
+- **Caminho encadeado (detour exato, ex. GodStix/Aurora)**
+  mantido com guard de input antes de ler/zerar estado,
+  gate de chamador + barrier nos stubs, cross-check do
+  front buffer, PA recalculado por quadro, invalidação na
+  troca de título, contiguidade física provada de
+  streams/front, anel GPU só no layout provado revalidado
+  com `dcbst`, seqlocks de snapshot/front/cache, época de
+  slot e rate-limit de desenho de ~16 ms.
+- Mesmo **AVISO DE RECUPERAÇÃO: teste só com pendrive de
+  resgate testado**. Ainda não provado em console real.
+  Se crashar/congelar ou o menu não aparecer, mande
+  `som360-plugin-sonda.txt`, `Som360Plugin.log` e diga a
+  dash, se tem GodStix/outro plugin e o que estava fazendo.
+- Quem já tem o plugin: atualize pelo app, **Atualizar o
+  arquivo do plugin**, reinicie uma vez, LB+RB na dash/jogo.
+- Regras v29 mantidas.
