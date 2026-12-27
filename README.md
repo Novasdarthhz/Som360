@@ -941,6 +941,29 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   arquivo do plugin**, reinicie uma vez, LB+RB na dash/jogo.
 - Regras v29 mantidas.
 
+## Novidades 0.4.104 — plugin v34 (menu desenhado testável)
+
+Depois do rollback seguro da v33, o menu desenhado volta
+para teste do jeito mais contido: desenho **só no menu
+manual** (LB+RB), e só pelo caminho encadeado exato (ex.:
+GodStix no caminho); sem esse caminho, vale a notificação.
+O pop-up de troca de faixa continua sendo a **notificação**
+do sistema. **Quarentena de 5 s** depois de ligar e depois
+de cada troca de título, carga do anel não recusa mais o
+desenho, e a **captura só liga depois que o menu desenha**:
+com o menu aberto, **seta cima = volume +, seta baixo =
+volume −**, L3 pausa/retoma, LT/RT faixa, **B fecha e os
+controles voltam**; se não desenhar, fallback por
+notificação com os controles livres. Diagnóstico novo no
+log (dump do anel/front e motivo de não desenhar). Música
+em segundo plano igual. Quem já tem: atualize pelo app,
+**Atualizar o arquivo do plugin**, reinicie uma vez, espere
+a dash estabilizar (>5 s), toque, saia para a dash, LB+RB,
+setas para o volume, B fecha; depois igual no jogo. Se não
+aparecer, mande `som360-plugin-sonda.txt` e
+`Som360Plugin.log`. Regras v29 mantidas. Ainda não provado
+em console real; teste só com pendrive de resgate testado.
+
 ## Novidades 0.4.103 — plugin v33 (rollback do desenho)
 
 Relatos na v32: menu desenhado não aparece, chuvisco/
