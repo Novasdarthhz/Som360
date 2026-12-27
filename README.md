@@ -785,3 +785,31 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   uma vez. Rollback ainda não confirmado no console do
   testador; se crashar de novo, mandar
   `som360-plugin-sonda.txt` + `Som360Plugin.log`.
+
+## Novidades 0.4.92 — plugin v24 (menu desenhado religado corrigido)
+
+- Causas concretas da v22 achadas fora do console e corrigidas:
+  os stubs dos hooks violavam a ABI (salvos/struct dentro da área
+  de parâmetros do chamado, callee-saved truncados em 32 bits e
+  argumentos de pilha do VdSwap lidos do lugar errado) e a divisão
+  do fluxo de desenho por terços de linhas estourava o teto do
+  primeiro segmento, então o menu nunca desenhava e só saía a
+  notificação. Stubs novos respeitam a ABI (salvos/struct fora da
+  área de parâmetros, `std`/`ld`, args de pilha copiados certos,
+  gate no stub: em latch é tail-call puro para o anterior) e a
+  divisão do fluxo agora é por contagem de pacotes.
+- Dois caminhos com gates exatos: encadeado no detour já presente
+  (provável GodStix, chamado primeiro) ou caminho livre sem detour
+  (sonda do testador Jaum: VdSwap com palavras esperadas e XInput
+  sem detour), com trampolim do original; a captura de botões só
+  instala se o prólogo do XInput passar na allowlist estreita, senão
+  o menu desenhado aparece e os comandos ficam L3/LT/RT.
+- **AVISO DE RECUPERAÇÃO: teste só com pendrive de resgate testado.**
+  Se crashar, volte pelo resgate e mande o
+  `som360-plugin-sonda.txt` da pasta do app. Ainda não provado em
+  console real.
+- Quem já tem o plugin: atualize pelo app, depois Configurações >
+  Segundo plano (plugin) > **Atualizar o arquivo do plugin**,
+  reinicie uma vez, toque uma música, saia pra dash/jogo e aperte
+  **LB+RB**.
+- Regras v29 mantidas.
