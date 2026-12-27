@@ -941,7 +941,15 @@ Novidades 0.4.68: reserva mais firme para quem continua em 0% (servidor europeu 
   arquivo do plugin**, reinicie uma vez, LB+RB na dash/jogo.
 - Regras v29 mantidas.
 
-## Novidades 0.4.101 — plugin v32 (app mais leve)
+## Novidades 0.4.102 — plugin v32 (threads separadas)
+
+Feeder/decodificador/download/miniaturas/pré-decodificação
+cada um na sua hardware thread, abertura sem IO síncrono,
+pré-decodificação pausando sempre, download do plugin sem
+apagar o anterior e Atualizar reconhecendo aliases
+Usb0:/Hdd1:. Inclui a 0.4.101. Ainda não provado em console.
+
+## Novidades 0.4.102 — plugin v32 (app mais leve)
 
 App mais leve (ícones do trilho, miniaturas, IO da fila,
 repetição do D-pad) e Segundo plano reconhecendo launch.ini
