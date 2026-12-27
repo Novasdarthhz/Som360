@@ -21,7 +21,7 @@ Feito para todo mundo usar, em qualquer dash.
   atalho continua **fora do app, na dash e no jogo**, com a
   fila já preparada e o **volume da música separado do jogo**.
   Sem menu residente e sem LB+RB; no Xbox só a notificação com
-  o nome da música.
+  o nome da música, fora do app (nunca dentro dele).
 
 - **Play direto na forma provada primeiro**, sem bootstrap nem
   extras antes; conta Google comum obrigatória validada na
@@ -1130,3 +1130,28 @@ regras v29 iguais. Ainda não provado em console real.
   dash (não pode congelar; sem desenho, controles voltam e
   a notificação aparece), igual no jogo, B fecha.
 - Regras v29 mantidas.
+
+## Novidades 0.4.111 — plugin v39 (notificação nunca dentro do app)
+
+Correção do relato de 2026-12-27: tocando no app, a
+notificação nativa "Som360: <música>" apareceu do nada, a
+tela congelou e o áudio continuou. Causa provável: o plugin
+considerava o app fechado se o heartbeat da fila atrasasse
+mais de 6 s (stall da UI), assumia a faixa e notificava
+dentro do app; aviso pendente também não revalidava na
+entrega. Correções: limiar de app vivo 6 → 15 s (sair do app
+continua rápido pela troca de título), conteúdo/posição
+novos da fila provam vida mesmo com seq igual, aviso de
+música pendente descartado se o app estiver aberto (aviso
+de sistema do boot pulado preservado), faixa aberta com
+identidade id+caminho invalidada ao app abrir ou a fila
+trocar a atual, site do controle pelo celular só com sessão
+ativa + fila + app fechado, heartbeat da fila por thread
+independente no app (mesmo com a tela presa) e watchdog de
+gap de quadro no log. Sem hook/menu/captura, GodStix e
+`launch.ini` intocados, nada ativado no boot. Quem já tem:
+atualize pelo app, **Atualizar o arquivo do plugin**,
+reinicie uma vez, toque no app e espere — a notificação não
+pode aparecer dentro do app nem a tela congelar. Regras v29
+mantidas. Ainda não provado em console real; teste só com
+pendrive de resgate testado.
