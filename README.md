@@ -1267,3 +1267,19 @@ plugin**, reinicie uma vez, só com pendrive de resgate
 testado; passe de 3 músicas jogando, se der com o site
 aberto. Regras v29 mantidas. Ainda não provado em
 console real.
+
+## Novidades 0.4.118 — só app (plugin v45 igual): sonda Guide decisiva
+
+Passo seguro rumo ao item Som360 na aba Mídia do Guide/Home
+(igual ao GodStix): **nenhum item/hook novo nesta versão** —
+só a sonda de leitura que o plugin v45 já fazia, agora
+decisiva numa foto. Em Configurações > Segundo plano
+(plugin), a linha Guide/Mídia vem primeiro sem cortar, e o
+detalhe (A) começa pelo Guide dentro das 12 linhas da tela:
+vez 1/2, etapa, decisão traduzida, classes 421/714/745/855,
+hud, ordinais e estabilidade. Se faltar a vez 2, a tela
+instrui: abrir um jogo/app, esperar 5 s, voltar ao Som360 e
+fotografar. Plugin v45 byte a byte igual ao da 0.4.117 (sem
+atualizar arquivo do plugin nem reiniciar por esta versão);
+GodStix/`launch.ini` intocados, regras v29 mantidas. Ainda
+não provado em console real.
