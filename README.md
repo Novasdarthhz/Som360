@@ -1,4 +1,4 @@
-# Som360 1.0
+# Som360 1.0.1
 
 App de música para **Xbox 360 desbloqueado**: catálogo só de músicas
 para buscar e tocar, com conta Google comum (não Premium) por
@@ -8,10 +8,10 @@ código/QR no celular. Feito para todo mundo usar, em qualquer dash.
 > usa a API interna do YouTube Music de forma não oficial; o serviço
 > pode mudar as regras e o app pode precisar de atualização.
 
-## A 1.0 é limpa: só música
+## A 1.0.1 é limpa: só música
 
 - **Sem plugin, sem segundo plano, sem menu residente e sem Guide.**
-  A 1.0 não baixa, não instala e não usa plugin nenhum, e não mexe
+  A 1.0.1 não baixa, não instala e não usa plugin nenhum, e não mexe
   no `launch.ini`. Quem tinha o plugin antigo instalado continua com
   ele no console até remover por conta própria — a atualização não
   apaga nada do seu console.
@@ -43,7 +43,7 @@ código/QR no celular. Feito para todo mundo usar, em qualquer dash.
 
 ## Instalar
 
-Baixe `Som360-1.0-instalacao.zip`, copie a pasta `Som360` para o HD
+Baixe `Som360-1.0.1-instalacao.zip`, copie a pasta `Som360` para o HD
 interno ou pendrive e abra o `default.xex` pela sua dash. Quem já
 tem o Som360 atualiza pelo próprio app.
 
